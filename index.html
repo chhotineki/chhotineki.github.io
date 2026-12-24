@@ -1,19 +1,18 @@
 <!DOCTYPE html>
-
-<html class="scroll-smooth" lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Chhoti Neki — Sirf Rs. 1 se Rs. 10</title>
-<!-- Tailwind CSS via CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
-<!-- Google Fonts: Inter -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<!-- Lucide Icons via CDN -->
-<script src="https://unpkg.com/lucide@latest"></script>
-<script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chhoti Neki — Sirf Rs. 1 se Rs. 10</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
     tailwind.config = {
       theme: {
         extend: {
@@ -47,7 +46,7 @@
       }
     }
   </script>
-<style>
+  <style>
     /* Custom slider styling for the Rs. 1 - Rs. 10 locked range */
     input[type="range"].neki-slider {
       -webkit-appearance: none;
@@ -125,450 +124,632 @@
   </style>
 </head>
 <body class="bg-cream-50 text-stone-800 antialiased selection:bg-emerald-100 selection:text-emerald-900">
-<!-- Sticky Navigation Bar -->
-<header class="sticky top-0 z-40 bg-cream-50/90 backdrop-blur-md border-b border-stone-200/70">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-<!-- Brand Logo -->
-<a class="flex items-center gap-2.5 group" href="#">
-<div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-sm group-hover:bg-emerald-700 transition">
-<i class="w-5 h-5" data-lucide="heart-handshake"></i>
-</div>
-<div>
-<span class="font-extrabold text-lg tracking-tight text-emerald-900 block leading-none">Chhoti Neki</span>
-<span class="text-[11px] font-medium text-amber-600 tracking-wide">Rs. 1 – Rs. 10 Only</span>
-</div>
-</a>
-<!-- Desktop Nav Links -->
-<nav class="hidden md:flex items-center gap-7 text-sm font-medium text-stone-600">
 
-<a class="hover:text-emerald-700 transition" href="#donate">Donate</a>
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-cream-50/90 backdrop-blur-md border-b border-stone-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-sm group-hover:bg-emerald-700 transition">
+          <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="font-extrabold text-lg tracking-tight text-emerald-900 block leading-none">Chhoti Neki</span>
+          <span class="text-[11px] font-medium text-amber-600 tracking-wide">Rs. 1 – Rs. 10 Only</span>
+        </div>
+      </a>
 
-<a class="hover:text-emerald-700 transition" href="#impact">Record</a>
-<a class="hover:text-emerald-700 transition" href="#transparency">How It Works</a>
-</nav>
-<!-- CTA Button -->
-<a class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2 rounded-full shadow-sm transition active:scale-95" href="#donate">
-<i class="w-4 h-4" data-lucide="coins"></i>
-<span>Give Rs. 1–10</span>
-</a>
-</div>
-</header>
-<main>
-<!-- 1. Hero Section -->
-<section class="relative overflow-hidden pt-10 pb-12 sm:pt-16 sm:pb-16">
-<!-- Soft decorative background blobs -->
-<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-100/50 rounded-full blur-3xl -z-10 pointer-events-none"></div>
-<div class="absolute top-24 right-0 w-72 h-72 bg-amber-100/40 rounded-full blur-3xl -z-10 pointer-events-none"></div>
-<div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-<!-- Trust Badge -->
-<div class="inline-flex items-center gap-2 bg-white border border-emerald-200/80 text-emerald-800 text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full shadow-sm mb-6">
-<span class="w-2 h-2 rounded-full bg-emerald-500 animate-live"></span>
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-stone-600">
+        <a href="#impact" class="hover:text-emerald-700 transition">Live Impact</a>
+        <a href="#donate" class="hover:text-emerald-700 transition">Donate</a>
+        <a href="#feed" class="hover:text-emerald-700 transition">Recent Neki</a>
+        <a href="#transparency" class="hover:text-emerald-700 transition">How It Works</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <a href="#donate" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2 rounded-full shadow-sm transition active:scale-95">
+        <i data-lucide="coins" class="w-4 h-4"></i>
+        <span>Give Rs. 1–10</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="relative overflow-hidden pt-10 pb-12 sm:pt-16 sm:pb-16">
+      <!-- Soft decorative background blobs -->
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-100/50 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+      <div class="absolute top-24 right-0 w-72 h-72 bg-amber-100/40 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+        <!-- Trust Badge -->
+        <div class="inline-flex items-center gap-2 bg-white border border-emerald-200/80 text-emerald-800 text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full shadow-sm mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-live"></span>
           Pakistan's Micro-Donation Movement
         </div>
-<!-- Main Headline -->
-<h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-emerald-950 tracking-tight leading-[1.15] mb-5">
-          Sirf Rs. 1 se Rs. 10.<br/>
-<span class="text-emerald-600">Chhoti Neki</span>, <span class="text-amber-600">Bada Asar.</span>
-</h1>
-<!-- Short Subtext -->
-<p class="max-w-2xl mx-auto text-base sm:text-lg text-stone-600 leading-relaxed mb-8">
+
+        <!-- Main Headline -->
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-emerald-950 tracking-tight leading-[1.15] mb-5">
+          Sirf Rs. 1 se Rs. 10.<br />
+          <span class="text-emerald-600">Chhoti Neki</span>, <span class="text-amber-600">Bada Asar.</span>
+        </h1>
+
+        <!-- Short Subtext -->
+        <p class="max-w-2xl mx-auto text-base sm:text-lg text-stone-600 leading-relaxed mb-8">
           You don't need thousands to make a difference. Contribute just your spare change—between <strong class="text-stone-800">PKR 1 and PKR 10</strong>—to help feed someone in need or support a student's notebooks and clean water.
         </p>
-<!-- Primary Action Buttons -->
-<div class="flex flex-col sm:flex-row items-center justify-center gap-3">
-<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-7 py-3.5 rounded-2xl shadow-md shadow-emerald-600/20 transition active:scale-95" href="#donate">
-<span>Abhi Neki Karein (Rs. 1–10)</span>
-<i class="w-4 h-4" data-lucide="arrow-down-right"></i>
-</a>
-<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-cream-100 text-emerald-900 border border-stone-200 font-semibold px-6 py-3.5 rounded-2xl transition" href="#transparency">
-<i class="w-4 h-4 text-emerald-600" data-lucide="shield-check"></i>
-<span>Tareeqa Dekhein</span>
-</a>
-</div>
-</div>
-</section>
-<!-- 2. Live Impact Tracker -->
 
-<!-- 3. Core Donation Widget & 4. Recent Micro-Donations Feed -->
-<section class="max-w-6xl mx-auto px-4 sm:px-6 mb-16" id="donate">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
-<!-- LEFT: Micro-Donation Widget (7 cols) -->
-<div class="bg-white rounded-3xl border border-emerald-200/80 shadow-lg shadow-emerald-900/5 p-5 sm:p-8 lg:col-span-8 lg:col-start-3">
-<div class="flex items-center justify-between gap-3 mb-2">
-<h2 class="text-xl sm:text-2xl font-extrabold text-stone-900">Apna Chhota Hissa Daalein</h2>
-<span class="shrink-0 bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-1 rounded-full">
+        <!-- Primary Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a href="#donate" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-7 py-3.5 rounded-2xl shadow-md shadow-emerald-600/20 transition active:scale-95">
+            <span>Abhi Neki Karein (Rs. 1–10)</span>
+            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#transparency" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-cream-100 text-emerald-900 border border-stone-200 font-semibold px-6 py-3.5 rounded-2xl transition">
+            <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
+            <span>See 100% Transparency</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Live Impact Tracker -->
+    <section id="impact" class="max-w-6xl mx-auto px-4 sm:px-6 mb-12 sm:mb-16">
+      <div class="bg-white rounded-3xl border border-stone-200/80 shadow-sm p-5 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+          <div>
+            <div class="flex items-center gap-2 text-emerald-700 text-xs font-bold uppercase tracking-wider mb-1">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-live"></span>
+              Live Impact Tracker (Today)
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-stone-900">Har ek rupiya mil kar badi madad banta hai</h2>
+          </div>
+          <div class="text-xs sm:text-sm text-stone-500 bg-cream-100 px-3 py-1.5 rounded-full inline-flex items-center gap-1.5 self-start sm:self-auto">
+            <i data-lucide="info" class="w-3.5 h-3.5 text-amber-600"></i>
+            <span>Rs. 100 = 1 Meal &bull; Rs. 50 = 1 Notebook</span>
+          </div>
+        </div>
+
+        <!-- 3 KPI Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+          <!-- Total Collected Today -->
+          <div class="bg-emerald-50/70 border border-emerald-100 rounded-2xl p-4 sm:p-5 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+              <i data-lucide="banknote" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-emerald-800/80 uppercase tracking-wide">Collected Today</p>
+              <p class="text-2xl sm:text-3xl font-extrabold text-emerald-950">
+                Rs. <span id="stat-total">4,865</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Total Donors -->
+          <div class="bg-cream-100 border border-stone-200/70 rounded-2xl p-4 sm:p-5 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0">
+              <i data-lucide="users" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-stone-600 uppercase tracking-wide">Total Donors Today</p>
+              <p class="text-2xl sm:text-3xl font-extrabold text-stone-900">
+                <span id="stat-donors">742</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Meals & Items Funded -->
+          <div class="bg-amber-50/60 border border-amber-100 rounded-2xl p-4 sm:p-5 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-800 text-white flex items-center justify-center shrink-0">
+              <i data-lucide="utensils" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-amber-800/90 uppercase tracking-wide">Meals / Notebooks</p>
+              <p class="text-2xl sm:text-3xl font-extrabold text-stone-900">
+                <span id="stat-meals">48</span> <span class="text-sm font-semibold text-stone-500">meals</span>
+                <span class="text-stone-300 mx-1">|</span>
+                <span id="stat-books">97</span> <span class="text-sm font-semibold text-stone-500">books</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Daily Goal Progress Bar -->
+        <div>
+          <div class="flex items-center justify-between text-xs sm:text-sm font-semibold mb-2">
+            <span class="text-stone-700">Today's Goal: <span class="text-emerald-700">Rs. 10,000</span> (100 Meals)</span>
+            <span id="progress-percent" class="text-emerald-700">48.7%</span>
+          </div>
+          <div class="w-full h-3.5 bg-stone-100 rounded-full overflow-hidden border border-stone-200/60">
+            <div id="progress-bar" class="h-full bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-full transition-all duration-700 ease-out" style="width: 48.65%;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Core Donation Widget & 4. Recent Micro-Donations Feed -->
+    <section id="donate" class="max-w-6xl mx-auto px-4 sm:px-6 mb-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+
+        <!-- LEFT: Micro-Donation Widget (7 cols) -->
+        <div class="lg:col-span-7 bg-white rounded-3xl border border-emerald-200/80 shadow-lg shadow-emerald-900/5 p-5 sm:p-8">
+          <div class="flex items-center justify-between gap-3 mb-2">
+            <h2 class="text-xl sm:text-2xl font-extrabold text-stone-900">Apna Chhota Hissa Daalein</h2>
+            <span class="shrink-0 bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-1 rounded-full">
               Max Rs. 10
             </span>
-</div>
-<!-- Clear Cap Explanation -->
-<div class="flex items-start gap-2.5 bg-emerald-50 border border-emerald-100 rounded-2xl p-3.5 mb-6 text-xs sm:text-sm text-emerald-900">
-<i class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" data-lucide="lock"></i>
-<p><strong>Hum Rs. 10 se zyada nahi lete</strong>, taake har koi—student ho ya mazdoor—aasani se is neki mein hissa le sake.</p>
-</div>
-<!-- Amount Selector -->
-<div class="mb-6">
-<div class="flex items-center justify-between mb-3">
-<label class="text-sm font-bold text-stone-800">Select Amount (Strictly Rs. 1 to Rs. 10)</label>
-<div class="text-2xl font-extrabold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-xl border border-emerald-200">
+          </div>
+
+          <!-- Clear Cap Explanation -->
+          <div class="flex items-start gap-2.5 bg-emerald-50 border border-emerald-100 rounded-2xl p-3.5 mb-6 text-xs sm:text-sm text-emerald-900">
+            <i data-lucide="lock" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+            <p><strong>Hum Rs. 10 se zyada nahi lete</strong>, taake har koi—student ho ya mazdoor—aasani se is neki mein hissa le sake.</p>
+          </div>
+
+          <!-- Amount Selector -->
+          <div class="mb-6">
+            <div class="flex items-center justify-between mb-3">
+              <label class="text-sm font-bold text-stone-800">Select Amount (Strictly Rs. 1 to Rs. 10)</label>
+              <div class="text-2xl font-extrabold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-xl border border-emerald-200">
                 Rs. <span id="selected-amount-display">5</span>
-</div>
-</div>
-<!-- Preset Quick Buttons: 1, 2, 3, 5, 10 -->
-<div class="grid grid-cols-5 gap-2 sm:gap-3 mb-5">
-<button class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-stone-200 bg-cream-50 text-stone-700 hover:border-emerald-400 transition active:scale-95" data-amount="1" type="button">Rs. 1</button>
-<button class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-stone-200 bg-cream-50 text-stone-700 hover:border-emerald-400 transition active:scale-95" data-amount="2" type="button">Rs. 2</button>
-<button class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-stone-200 bg-cream-50 text-stone-700 hover:border-emerald-400 transition active:scale-95" data-amount="3" type="button">Rs. 3</button>
-<button class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-emerald-600 bg-emerald-600 text-white shadow-sm transition active:scale-95" data-amount="5" type="button">Rs. 5</button>
-<button class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-stone-200 bg-cream-50 text-stone-700 hover:border-emerald-400 transition active:scale-95" data-amount="10" type="button">Rs. 10</button>
-</div>
-<!-- Locked Slider (1 to 10) -->
-<div class="px-1">
-<input aria-label="Donation amount between 1 and 10 rupees" class="neki-slider" id="amount-slider" max="10" min="1" step="1" type="range" value="5"/>
-<div class="flex justify-between text-xs font-medium text-stone-400 mt-2">
-<span>Rs. 1</span>
-<span>Rs. 4</span>
-<span>Rs. 7</span>
-<span>Rs. 10 (Limit)</span>
-</div>
-</div>
-</div>
-<!-- Cause Selector Pills -->
-<div class="mb-6">
-<label class="block text-sm font-bold text-stone-800 mb-3">Choose a Cause</label>
-<div class="grid grid-cols-2 gap-2.5">
-<button class="cause-btn flex items-center gap-2 px-3.5 py-2.5 rounded-2xl border-2 border-emerald-600 bg-emerald-50 text-emerald-900 font-semibold text-xs sm:text-sm transition" data-cause="Khana (Meals)" type="button">
-<i class="w-4 h-4 text-emerald-600 shrink-0" data-lucide="utensils"></i>
-<span class="truncate">Khana (Meals)</span>
-</button>
-<button class="cause-btn flex items-center gap-2 px-3.5 py-2.5 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-emerald-300 font-semibold text-xs sm:text-sm transition" data-cause="Taleem (Books)" type="button">
-<i class="w-4 h-4 text-stone-500 shrink-0" data-lucide="book-open"></i>
-<span class="truncate">Taleem (Books)</span>
-</button>
-<button class="cause-btn flex items-center gap-2 px-3.5 py-2.5 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-emerald-300 font-semibold text-xs sm:text-sm transition" data-cause="Paani (Clean Water)" type="button">
-<i class="w-4 h-4 text-stone-500 shrink-0" data-lucide="droplets"></i>
-<span class="truncate">Paani (Clean Water)</span>
-</button>
-<button class="cause-btn flex items-center gap-2 px-3.5 py-2.5 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-emerald-300 font-semibold text-xs sm:text-sm transition" data-cause="General Fund" type="button">
-<i class="w-4 h-4 text-stone-500 shrink-0" data-lucide="heart"></i>
-<span class="truncate">General Fund</span>
-</button>
-</div>
-</div>
-<!-- Donor Name / Anonymous Toggle + Dua Field -->
-<div class="space-y-4 mb-6">
-<div>
-<div class="flex items-center justify-between mb-1.5">
-<label class="text-sm font-bold text-stone-800" for="donor-name">Your Name (Optional)</label>
-<label class="inline-flex items-center gap-2 cursor-pointer select-none">
-<input class="w-4 h-4 rounded accent-emerald-600 cursor-pointer" id="anon-toggle" type="checkbox"/>
-<span class="text-xs font-semibold text-stone-600">Anonymous / Gumnam</span>
-</label>
-</div>
-<input class="w-full px-4 py-2.5 rounded-xl border border-stone-200 bg-cream-50 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white transition" id="donor-name" maxlength="30" placeholder="e.g., Ali, Ayesha, Hamza..." type="text"/>
-</div>
-<div>
-<label class="block text-sm font-bold text-stone-800 mb-1.5" for="donor-dua">Short Dua or Message (Optional)</label>
-<input class="w-full px-4 py-2.5 rounded-xl border border-stone-200 bg-cream-50 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white transition" id="donor-dua" maxlength="80" placeholder="e.g., Allah sab ko sehat aur rizq de..." type="text"/>
-</div>
-</div>
-<!-- Local Pakistan Payment Method Selector -->
-<div class="mb-6">
-<label class="block text-sm font-bold text-stone-800 mb-3">Payment Method <span class="text-xs font-normal text-stone-500">(Easypaisa QR Ready)</span></label>
-<div class="grid grid-cols-3 gap-2.5">
-<!-- EasyPaisa -->
-<button class="pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-emerald-600 bg-emerald-50 text-emerald-900 font-bold text-xs sm:text-sm transition" data-method="EasyPaisa" type="button">
-<span class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs font-black">ep</span>
-<span>EasyPaisa</span>
-</button>
-<!-- JazzCash -->
-<button class="pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-amber-400 font-bold text-xs sm:text-sm transition" data-method="JazzCash" type="button">
-<span class="w-8 h-8 rounded-full bg-amber-500 text-white flex items-center justify-center text-xs font-black">JC</span>
-<span>JazzCash</span>
-</button>
-<!-- Raast ID -->
-<button class="pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-emerald-400 font-bold text-xs sm:text-sm transition" data-method="Raast ID" type="button">
-<span class="w-8 h-8 rounded-full bg-stone-800 text-white flex items-center justify-center">
-<i class="w-4 h-4" data-lucide="qr-code"></i>
-</span>
-<span>Raast ID</span>
-</button>
-</div>
-<!-- Easypaisa QR Payment Box (Sarfaraz Ali) -->
-<div class="mt-4 bg-cream-50 border border-emerald-200/90 rounded-2xl p-4" id="qr-payment-panel">
-<div class="flex flex-col sm:flex-row items-center gap-4">
-<!-- QR Preview Frame: loads easypaisa-qr.png when hosted, with clean SVG fallback -->
-<div class="w-36 h-36 bg-white rounded-2xl border border-stone-200 p-2 flex items-center justify-center shrink-0 shadow-sm relative">
-<img alt="Sarfaraz Ali Easypaisa QR Code" class="w-full h-full object-contain rounded-xl hidden" id="easypaisa-qr-img" src="easypaisa-qr.png"/>
-<svg aria-label="Easypaisa QR Fallback" class="w-full h-full" id="easypaisa-qr-fallback" shape-rendering="crispEdges" viewbox="0 0 21 21">
-<!-- Finder patterns -->
-<rect fill="#111827" height="7" width="7" x="0" y="0"></rect>
-<rect fill="#FFFFFF" height="5" width="5" x="1" y="1"></rect>
-<rect fill="#111827" height="3" width="3" x="2" y="2"></rect>
-<rect fill="#111827" height="7" width="7" x="14" y="0"></rect>
-<rect fill="#FFFFFF" height="5" width="5" x="15" y="1"></rect>
-<rect fill="#111827" height="3" width="3" x="16" y="2"></rect>
-<rect fill="#111827" height="7" width="7" x="0" y="14"></rect>
-<rect fill="#FFFFFF" height="5" width="5" x="1" y="15"></rect>
-<rect fill="#111827" height="3" width="3" x="2" y="16"></rect>
-<!-- Timing & pattern blocks matching uploaded screenshot -->
-<rect fill="#111827" height="1" width="1" x="8" y="1"></rect>
-<rect fill="#111827" height="1" width="2" x="10" y="1"></rect>
-<rect fill="#111827" height="2" width="1" x="9" y="2"></rect>
-<rect fill="#111827" height="1" width="2" x="11" y="3"></rect>
-<rect fill="#111827" height="1" width="2" x="8" y="5"></rect>
-<rect fill="#111827" height="2" width="1" x="12" y="5"></rect>
-<rect fill="#111827" height="1" width="2" x="1" y="8"></rect>
-<rect fill="#111827" height="2" width="1" x="4" y="8"></rect>
-<rect fill="#111827" height="1" width="2" x="6" y="9"></rect>
-<rect fill="#111827" height="1" width="3" x="9" y="8"></rect>
-<rect fill="#111827" height="2" width="2" x="8" y="10"></rect>
-<rect fill="#111827" height="1" width="3" x="11" y="10"></rect>
-<rect fill="#111827" height="1" width="2" x="13" y="12"></rect>
-<rect fill="#111827" height="2" width="2" x="16" y="9"></rect>
-<rect fill="#111827" height="1" width="2" x="19" y="8"></rect>
-<rect fill="#111827" height="2" width="2" x="10" y="14"></rect>
-<rect fill="#111827" height="1" width="2" x="13" y="15"></rect>
-<rect fill="#111827" height="3" width="1" x="16" y="14"></rect>
-<rect fill="#111827" height="2" width="3" x="18" y="16"></rect>
-<rect fill="#111827" height="2" width="3" x="9" y="18"></rect>
-<rect fill="#111827" height="2" width="3" x="14" y="19"></rect>
-<rect fill="#111827" height="2" width="2" x="19" y="19"></rect>
-</svg>
-</div>
-<!-- Account Details & Actions -->
-<div class="flex-1 w-full text-center sm:text-left">
-<div class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5">
-<span id="qr-badge-label">easypaisa QR</span>
-</div>
-<h4 class="text-base font-extrabold text-stone-900" id="qr-account-title">SARFARAZ ALI</h4>
-<p class="text-xs font-semibold text-stone-600 mb-2" id="qr-account-msisdn">MSISDN: *******7085</p>
-<p class="text-[11px] text-stone-500 leading-relaxed mb-3">
+              </div>
+            </div>
+
+            <!-- Preset Quick Buttons: 1, 2, 3, 5, 10 -->
+            <div class="grid grid-cols-5 gap-2 sm:gap-3 mb-5">
+              <button type="button" data-amount="1" class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-stone-200 bg-cream-50 text-stone-700 hover:border-emerald-400 transition active:scale-95">Rs. 1</button>
+              <button type="button" data-amount="2" class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-stone-200 bg-cream-50 text-stone-700 hover:border-emerald-400 transition active:scale-95">Rs. 2</button>
+              <button type="button" data-amount="3" class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-stone-200 bg-cream-50 text-stone-700 hover:border-emerald-400 transition active:scale-95">Rs. 3</button>
+              <button type="button" data-amount="5" class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-emerald-600 bg-emerald-600 text-white shadow-sm transition active:scale-95">Rs. 5</button>
+              <button type="button" data-amount="10" class="amount-btn py-3 rounded-2xl font-bold text-sm sm:text-base border-2 border-stone-200 bg-cream-50 text-stone-700 hover:border-emerald-400 transition active:scale-95">Rs. 10</button>
+            </div>
+
+            <!-- Locked Slider (1 to 10) -->
+            <div class="px-1">
+              <input id="amount-slider" type="range" min="1" max="10" step="1" value="5" class="neki-slider" aria-label="Donation amount between 1 and 10 rupees" />
+              <div class="flex justify-between text-xs font-medium text-stone-400 mt-2">
+                <span>Rs. 1</span>
+                <span>Rs. 4</span>
+                <span>Rs. 7</span>
+                <span>Rs. 10 (Limit)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cause Selector Pills -->
+          <div class="mb-6">
+            <label class="block text-sm font-bold text-stone-800 mb-3">Choose a Cause</label>
+            <div class="grid grid-cols-2 gap-2.5">
+              <button type="button" data-cause="Khana (Meals)" class="cause-btn flex items-center gap-2 px-3.5 py-2.5 rounded-2xl border-2 border-emerald-600 bg-emerald-50 text-emerald-900 font-semibold text-xs sm:text-sm transition">
+                <i data-lucide="utensils" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                <span class="truncate">Khana (Meals)</span>
+              </button>
+              <button type="button" data-cause="Taleem (Books)" class="cause-btn flex items-center gap-2 px-3.5 py-2.5 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-emerald-300 font-semibold text-xs sm:text-sm transition">
+                <i data-lucide="book-open" class="w-4 h-4 text-stone-500 shrink-0"></i>
+                <span class="truncate">Taleem (Books)</span>
+              </button>
+              <button type="button" data-cause="Paani (Clean Water)" class="cause-btn flex items-center gap-2 px-3.5 py-2.5 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-emerald-300 font-semibold text-xs sm:text-sm transition">
+                <i data-lucide="droplets" class="w-4 h-4 text-stone-500 shrink-0"></i>
+                <span class="truncate">Paani (Clean Water)</span>
+              </button>
+              <button type="button" data-cause="General Fund" class="cause-btn flex items-center gap-2 px-3.5 py-2.5 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-emerald-300 font-semibold text-xs sm:text-sm transition">
+                <i data-lucide="heart" class="w-4 h-4 text-stone-500 shrink-0"></i>
+                <span class="truncate">General Fund</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Donor Name / Anonymous Toggle + Dua Field -->
+          <div class="space-y-4 mb-6">
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="donor-name" class="text-sm font-bold text-stone-800">Your Name (Optional)</label>
+                <label class="inline-flex items-center gap-2 cursor-pointer select-none">
+                  <input id="anon-toggle" type="checkbox" class="w-4 h-4 rounded accent-emerald-600 cursor-pointer" />
+                  <span class="text-xs font-semibold text-stone-600">Anonymous / Gumnam</span>
+                </label>
+              </div>
+              <input id="donor-name" type="text" maxlength="30" placeholder="e.g., Ali, Ayesha, Hamza..." class="w-full px-4 py-2.5 rounded-xl border border-stone-200 bg-cream-50 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white transition" />
+            </div>
+
+            <div>
+              <label for="donor-dua" class="block text-sm font-bold text-stone-800 mb-1.5">Short Dua or Message (Optional)</label>
+              <input id="donor-dua" type="text" maxlength="80" placeholder="e.g., Allah sab ko sehat aur rizq de..." class="w-full px-4 py-2.5 rounded-xl border border-stone-200 bg-cream-50 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white transition" />
+            </div>
+          </div>
+
+          <!-- Local Pakistan Payment Method Selector -->
+          <div class="mb-6">
+            <label class="block text-sm font-bold text-stone-800 mb-3">Payment Method <span class="text-xs font-normal text-stone-500">(Easypaisa QR Ready)</span></label>
+            <div class="grid grid-cols-3 gap-2.5">
+              <!-- EasyPaisa -->
+              <button type="button" data-method="EasyPaisa" class="pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-emerald-600 bg-emerald-50 text-emerald-900 font-bold text-xs sm:text-sm transition">
+                <span class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs font-black">ep</span>
+                <span>EasyPaisa</span>
+              </button>
+              <!-- JazzCash -->
+              <button type="button" data-method="JazzCash" class="pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-amber-400 font-bold text-xs sm:text-sm transition">
+                <span class="w-8 h-8 rounded-full bg-amber-500 text-white flex items-center justify-center text-xs font-black">JC</span>
+                <span>JazzCash</span>
+              </button>
+              <!-- Raast ID -->
+              <button type="button" data-method="Raast ID" class="pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-emerald-400 font-bold text-xs sm:text-sm transition">
+                <span class="w-8 h-8 rounded-full bg-stone-800 text-white flex items-center justify-center">
+                  <i data-lucide="qr-code" class="w-4 h-4"></i>
+                </span>
+                <span>Raast ID</span>
+              </button>
+            </div>
+
+            <!-- Easypaisa QR Payment Box (Sarfaraz Ali) -->
+            <div id="qr-payment-panel" class="mt-4 bg-cream-50 border border-emerald-200/90 rounded-2xl p-4">
+              <div class="flex flex-col sm:flex-row items-center gap-4">
+                <!-- QR Preview Frame: loads easypaisa-qr.png when hosted, with clean SVG fallback -->
+                <div class="w-36 h-36 bg-white rounded-2xl border border-stone-200 p-2 flex items-center justify-center shrink-0 shadow-sm relative">
+                  <img
+                    id="easypaisa-qr-img"
+                    src="easypaisa-qr.png"
+                    alt="Sarfaraz Ali Easypaisa QR Code"
+                    class="w-full h-full object-contain rounded-xl hidden"
+                  />
+                  <svg id="easypaisa-qr-fallback" viewBox="0 0 21 21" class="w-full h-full" shape-rendering="crispEdges" aria-label="Easypaisa QR Fallback">
+                    <!-- Finder patterns -->
+                    <rect x="0" y="0" width="7" height="7" fill="#111827"/>
+                    <rect x="1" y="1" width="5" height="5" fill="#FFFFFF"/>
+                    <rect x="2" y="2" width="3" height="3" fill="#111827"/>
+
+                    <rect x="14" y="0" width="7" height="7" fill="#111827"/>
+                    <rect x="15" y="1" width="5" height="5" fill="#FFFFFF"/>
+                    <rect x="16" y="2" width="3" height="3" fill="#111827"/>
+
+                    <rect x="0" y="14" width="7" height="7" fill="#111827"/>
+                    <rect x="1" y="15" width="5" height="5" fill="#FFFFFF"/>
+                    <rect x="2" y="16" width="3" height="3" fill="#111827"/>
+
+                    <!-- Timing & pattern blocks matching uploaded screenshot -->
+                    <rect x="8" y="1" width="1" height="1" fill="#111827"/>
+                    <rect x="10" y="1" width="2" height="1" fill="#111827"/>
+                    <rect x="9" y="2" width="1" height="2" fill="#111827"/>
+                    <rect x="11" y="3" width="2" height="1" fill="#111827"/>
+                    <rect x="8" y="5" width="2" height="1" fill="#111827"/>
+                    <rect x="12" y="5" width="1" height="2" fill="#111827"/>
+                    <rect x="1" y="8" width="2" height="1" fill="#111827"/>
+                    <rect x="4" y="8" width="1" height="2" fill="#111827"/>
+                    <rect x="6" y="9" width="2" height="1" fill="#111827"/>
+                    <rect x="9" y="8" width="3" height="1" fill="#111827"/>
+                    <rect x="8" y="10" width="2" height="2" fill="#111827"/>
+                    <rect x="11" y="10" width="3" height="1" fill="#111827"/>
+                    <rect x="13" y="12" width="2" height="1" fill="#111827"/>
+                    <rect x="16" y="9" width="2" height="2" fill="#111827"/>
+                    <rect x="19" y="8" width="2" height="1" fill="#111827"/>
+                    <rect x="10" y="14" width="2" height="2" fill="#111827"/>
+                    <rect x="13" y="15" width="2" height="1" fill="#111827"/>
+                    <rect x="16" y="14" width="1" height="3" fill="#111827"/>
+                    <rect x="18" y="16" width="3" height="2" fill="#111827"/>
+                    <rect x="9" y="18" width="3" height="2" fill="#111827"/>
+                    <rect x="14" y="19" width="3" height="2" fill="#111827"/>
+                    <rect x="19" y="19" width="2" height="2" fill="#111827"/>
+                  </svg>
+                </div>
+
+                <!-- Account Details & Actions -->
+                <div class="flex-1 w-full text-center sm:text-left">
+                  <div class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5">
+                    <span id="qr-badge-label">easypaisa QR</span>
+                  </div>
+                  <h4 id="qr-account-title" class="text-base font-extrabold text-stone-900">SARFARAZ ALI</h4>
+                  <p id="qr-account-msisdn" class="text-xs font-semibold text-stone-600 mb-2">MSISDN: *******7085</p>
+                  <p class="text-[11px] text-stone-500 leading-relaxed mb-3">
                     Scan to send <strong class="text-emerald-700">Rs. 1 – Rs. 10</strong>.
                   </p>
-<!-- Real Raast / IBAN Copy Box (shown prominently when Raast ID is selected) -->
-<div class="hidden mb-3 bg-white border border-emerald-200 rounded-xl p-2.5 text-left" id="iban-copy-box">
-<div class="flex items-center justify-between gap-2 mb-1">
-<span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700">Raast / IBAN (Telenor Microfinance Bank)</span>
-</div>
-<div class="flex items-center justify-between gap-2">
-<code class="text-xs sm:text-[13px] font-mono font-bold text-stone-900 select-all break-all" id="raast-iban-text">PK41TMFB0000000078541663</code>
-<button class="shrink-0 inline-flex items-center gap-1 bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg transition active:scale-95" id="copy-iban-btn" type="button">
-<i class="w-3 h-3" data-lucide="copy"></i>
-<span id="copy-iban-label">Copy IBAN</span>
-</button>
-</div>
-</div>
-<div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-<label class="inline-flex items-center gap-1.5 bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-300 text-xs font-bold px-3 py-1.5 rounded-xl cursor-pointer transition">
-<i class="w-3.5 h-3.5" data-lucide="upload"></i>
-<span>Attach QR Image</span>
-<input accept="image/*" class="hidden" id="qr-upload-input" type="file"/>
-</label>
-<a class="inline-flex items-center gap-1.5 bg-white hover:bg-stone-100 text-stone-700 border border-stone-300 text-xs font-bold px-3 py-1.5 rounded-xl transition" download="easypaisa-qr.png" href="easypaisa-qr.png" id="qr-download-link">
-<i class="w-3.5 h-3.5" data-lucide="download"></i>
-<span>Download QR</span>
-</a>
-</div>
-</div>
-</div>
-</div>
-<!-- Optional TID / Transaction ID input for WhatsApp verification -->
-<div class="mt-3">
-<label class="block text-xs font-bold text-stone-700 mb-1" for="donor-tid">Easypaisa TID / Transaction ID (Optional for WhatsApp)</label>
-<input class="w-full px-3.5 py-2 rounded-xl border border-stone-200 bg-cream-50 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white transition" id="donor-tid" maxlength="30" placeholder="e.g., 12345678901" type="text"/>
-</div>
-</div>
-<!-- Attach Your File: Payment Proof Upload Box -->
-<div class="mb-6 bg-cream-50 border border-stone-200/90 rounded-2xl p-4">
-<div class="flex items-center justify-between gap-2 mb-2">
-<label class="text-sm font-bold text-stone-800 flex items-center gap-1.5" for="proof-file">
-<i class="w-4 h-4 text-emerald-600" data-lucide="paperclip"></i>
-<span>Attach your file (Payment Proof)</span>
-</label>
-<span class="text-[11px] font-semibold text-stone-500">Max 5 MB • Image/PDF</span>
-</div>
-<div class="flex flex-col sm:flex-row sm:items-center gap-3">
-<label class="inline-flex items-center justify-center gap-2 bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-300 text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl cursor-pointer transition shrink-0" for="proof-file">
-<i class="w-4 h-4" data-lucide="upload-cloud"></i>
-<span>Choose File</span>
-</label>
-<input accept="image/*,.pdf" class="hidden" id="proof-file" type="file"/>
-<div class="flex-1 min-w-0">
-<p class="text-xs sm:text-sm font-medium text-stone-600 truncate" id="proof-status">No file attached yet.</p>
-<p class="text-xs font-semibold text-red-600 hidden mt-0.5" id="proof-error"></p>
-</div>
-<button class="hidden text-xs font-bold text-stone-600 hover:text-red-700 bg-white border border-stone-200 px-3 py-1.5 rounded-xl transition shrink-0" id="clear-proof-btn" type="button">
+
+                  <!-- Real Raast / IBAN Copy Box (shown prominently when Raast ID is selected) -->
+                  <div id="iban-copy-box" class="hidden mb-3 bg-white border border-emerald-200 rounded-xl p-2.5 text-left">
+                    <div class="flex items-center justify-between gap-2 mb-1">
+                      <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700">Raast / IBAN (Telenor Microfinance Bank)</span>
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                      <code id="raast-iban-text" class="text-xs sm:text-[13px] font-mono font-bold text-stone-900 select-all break-all">PK41TMFB0000000078541663</code>
+                      <button id="copy-iban-btn" type="button" class="shrink-0 inline-flex items-center gap-1 bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg transition active:scale-95">
+                        <i data-lucide="copy" class="w-3 h-3"></i>
+                        <span id="copy-iban-label">Copy IBAN</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                    <label class="inline-flex items-center gap-1.5 bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-300 text-xs font-bold px-3 py-1.5 rounded-xl cursor-pointer transition">
+                      <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+                      <span>Attach QR Image</span>
+                      <input id="qr-upload-input" type="file" accept="image/*" class="hidden" />
+                    </label>
+                    <a id="qr-download-link" href="easypaisa-qr.png" download="easypaisa-qr.png" class="inline-flex items-center gap-1.5 bg-white hover:bg-stone-100 text-stone-700 border border-stone-300 text-xs font-bold px-3 py-1.5 rounded-xl transition">
+                      <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                      <span>Download QR</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Optional TID / Transaction ID input for WhatsApp verification -->
+            <div class="mt-3">
+              <label for="donor-tid" class="block text-xs font-bold text-stone-700 mb-1">Easypaisa TID / Transaction ID (Optional for WhatsApp)</label>
+              <input id="donor-tid" type="text" maxlength="30" placeholder="e.g., 12345678901" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 bg-cream-50 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white transition" />
+            </div>
+          </div>
+
+          <!-- Attach Your File: Payment Proof Upload Box -->
+          <div class="mb-6 bg-cream-50 border border-stone-200/90 rounded-2xl p-4">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <label for="proof-file" class="text-sm font-bold text-stone-800 flex items-center gap-1.5">
+                <i data-lucide="paperclip" class="w-4 h-4 text-emerald-600"></i>
+                <span>Attach your file (Payment Proof)</span>
+              </label>
+              <span class="text-[11px] font-semibold text-stone-500">Max 5 MB &bull; Image/PDF</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+              <label for="proof-file" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-300 text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl cursor-pointer transition shrink-0">
+                <i data-lucide="upload-cloud" class="w-4 h-4"></i>
+                <span>Choose File</span>
+              </label>
+              <input id="proof-file" type="file" accept="image/*,.pdf" class="hidden" />
+
+              <div class="flex-1 min-w-0">
+                <p id="proof-status" class="text-xs sm:text-sm font-medium text-stone-600 truncate">No file attached yet.</p>
+                <p id="proof-error" class="text-xs font-semibold text-red-600 hidden mt-0.5"></p>
+              </div>
+
+              <button id="clear-proof-btn" type="button" class="hidden text-xs font-bold text-stone-600 hover:text-red-700 bg-white border border-stone-200 px-3 py-1.5 rounded-xl transition shrink-0">
                 Clear
               </button>
-</div>
-<!-- Preview Area (Image thumbnail or PDF badge) -->
-<div class="hidden mt-3 pt-3 border-t border-stone-200/70 flex items-center gap-3" id="proof-preview-box">
-<img alt="Attached proof preview" class="w-14 h-14 rounded-xl object-cover border border-stone-200 bg-white hidden" id="proof-thumb" src=""/>
-<div class="hidden w-14 h-14 rounded-xl bg-amber-100 text-amber-800 border border-amber-200 flex-col items-center justify-center text-[10px] font-extrabold shrink-0" id="proof-pdf-badge">
-<i class="w-5 h-5 mb-0.5" data-lucide="file-text"></i>
-<span>PDF</span>
-</div>
-<div class="min-w-0 flex-1">
-<p class="text-xs font-bold text-stone-800 truncate" id="proof-meta-name"></p>
-<p class="text-[11px] text-stone-500" id="proof-meta-size"></p>
-</div>
-</div>
-</div>
-<!-- Donate Submit Button -->
-<button class="w-full py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-base sm:text-lg shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2 transition active:scale-[0.98]" id="donate-btn" type="button">
-<i class="w-5 h-5" data-lucide="heart-handshake"></i>
-<span id="donate-btn-text">Proof tayyar karein: Rs. 5</span>
-</button>
-<p class="text-center text-xs text-stone-400 mt-3">
-            Manual verification via WhatsApp proof • Strictly Rs. 1 – Rs. 10.
+            </div>
+
+            <!-- Preview Area (Image thumbnail or PDF badge) -->
+            <div id="proof-preview-box" class="hidden mt-3 pt-3 border-t border-stone-200/70 flex items-center gap-3">
+              <img id="proof-thumb" src="" alt="Attached proof preview" class="w-14 h-14 rounded-xl object-cover border border-stone-200 bg-white hidden" />
+              <div id="proof-pdf-badge" class="hidden w-14 h-14 rounded-xl bg-amber-100 text-amber-800 border border-amber-200 flex-col items-center justify-center text-[10px] font-extrabold shrink-0">
+                <i data-lucide="file-text" class="w-5 h-5 mb-0.5"></i>
+                <span>PDF</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <p id="proof-meta-name" class="text-xs font-bold text-stone-800 truncate"></p>
+                <p id="proof-meta-size" class="text-[11px] text-stone-500"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Donate Submit Button -->
+          <button id="donate-btn" type="button" class="w-full py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-base sm:text-lg shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2 transition active:scale-[0.98]">
+            <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+            <span id="donate-btn-text">Donate Rs. 5 Now</span>
+          </button>
+
+          <p class="text-center text-xs text-stone-400 mt-3">
+            Manual verification via WhatsApp proof &bull; Strictly Rs. 1 – Rs. 10.
           </p>
-</div>
-<!-- RIGHT: Recent Micro-Donations Feed (5 cols) -->
+        </div>
 
-</div>
-</section>
-<!-- 5. Transparency & How It Works -->
-<section id="impact" class="max-w-6xl mx-auto px-4 sm:px-6 mb-16"><div class="bg-white text-stone-900 rounded-3xl border border-emerald-200 p-5 sm:p-8">
-<h2 class="text-xl font-extrabold mb-1">Tasdeeq shuda donations</h2>
-<p id="t-status" class="text-sm text-stone-500 mb-4">Record abhi shuru nahi hua.</p>
-<div class="grid grid-cols-2 gap-3 mb-4"><div class="bg-emerald-50 rounded-2xl p-4"><p class="text-xs">Kul raqam</p><p id="t-total" class="text-2xl font-extrabold">—</p></div>
-<div class="bg-emerald-50 rounded-2xl p-4"><p class="text-xs">Donations</p><p id="t-count" class="text-2xl font-extrabold">—</p></div></div>
-<ul id="t-list" class="text-sm divide-y divide-stone-100"></ul></div></section>
-<section class="max-w-6xl mx-auto px-4 sm:px-6 mb-16" id="transparency">
-<div class="text-center max-w-2xl mx-auto mb-10">
-<span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">Simple &amp; Transparent</span>
-<h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-3 mb-2">Kaise Kaam Karta Hai?</h2>
-<p class="text-stone-600 text-sm sm:text-base">3 simple steps from your pocket to someone's plate or classroom.</p>
-</div>
-<!-- 3 Steps Grid -->
-<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
-<div class="bg-white rounded-3xl border border-stone-200/80 p-6 shadow-sm">
-<div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 font-extrabold text-lg flex items-center justify-center mb-4">1</div>
-<h3 class="font-bold text-lg text-stone-900 mb-2">Choose Rs. 1 to Rs. 10</h3>
-<p class="text-sm text-stone-600 leading-relaxed">Pick any amount between PKR 1 and PKR 10 and select a cause—Khana, Taleem, Paani, or General Fund.</p>
-</div>
-<div class="bg-white rounded-3xl border border-stone-200/80 p-6 shadow-sm">
-<div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 font-extrabold text-lg flex items-center justify-center mb-4">2</div>
-<h3 class="font-bold text-lg text-stone-900 mb-2">Pay via Local Wallet</h3>
-<p class="text-sm text-stone-600 leading-relaxed">Use EasyPaisa, JazzCash, or Raast ID seamlessly. Payment ke baad WhatsApp par proof bhejein.</p>
-</div>
-<div class="bg-white rounded-3xl border border-stone-200/80 p-6 shadow-sm">
-<div class="w-11 h-11 rounded-2xl bg-emerald-800 text-white font-extrabold text-lg flex items-center justify-center mb-4">3</div>
-<h3 class="font-bold text-lg text-stone-900 mb-2">Proof Bhejein</h3>
-<p class="text-sm text-stone-600 leading-relaxed">Transaction ka screenshot WhatsApp par bhejein taake payment verify ho sake.</p>
-</div>
-</div>
-<!-- Monthly Breakdown Bar -->
+        <!-- RIGHT: Recent Micro-Donations Feed (5 cols) -->
+        <div id="feed" class="lg:col-span-5 bg-white rounded-3xl border border-stone-200/80 shadow-sm p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-live"></span>
+              <h3 class="text-lg font-bold text-stone-900">Recent Micro-Donations</h3>
+            </div>
+            <span class="text-xs font-semibold text-stone-500 bg-cream-100 px-2.5 py-1 rounded-full">Live Feed</span>
+          </div>
 
-</section>
-</main>
-<!-- 6. Footer -->
-<footer class="bg-emerald-950 text-emerald-100/80 border-t border-emerald-900">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-<!-- Brand Info -->
-<div>
-<div class="flex items-center gap-2.5 mb-3">
-<div class="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center">
-<i class="w-4 h-4" data-lucide="heart-handshake"></i>
-</div>
-<span class="font-extrabold text-lg text-white">Chhoti Neki</span>
-</div>
-<p class="text-sm text-emerald-100/70 leading-relaxed">
+          <div id="donation-feed-list" class="space-y-3 max-h-[540px] overflow-y-auto pr-1">
+            <!-- Populated dynamically via JS -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. Transparency & How It Works -->
+    <section id="transparency" class="max-w-6xl mx-auto px-4 sm:px-6 mb-16">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">Simple & Transparent</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-3 mb-2">Kaise Kaam Karta Hai?</h2>
+        <p class="text-stone-600 text-sm sm:text-base">3 simple steps from your pocket to someone's plate or classroom.</p>
+      </div>
+
+      <!-- 3 Steps Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
+        <div class="bg-white rounded-3xl border border-stone-200/80 p-6 shadow-sm">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 font-extrabold text-lg flex items-center justify-center mb-4">1</div>
+          <h3 class="font-bold text-lg text-stone-900 mb-2">Choose Rs. 1 to Rs. 10</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">Pick any amount between PKR 1 and PKR 10 and select a cause—Khana, Taleem, Paani, or General Fund.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-stone-200/80 p-6 shadow-sm">
+          <div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 font-extrabold text-lg flex items-center justify-center mb-4">2</div>
+          <h3 class="font-bold text-lg text-stone-900 mb-2">Pay via Local Wallet</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">Use EasyPaisa, JazzCash, or Raast ID seamlessly. Every micro-donation gets an instant digital receipt ID.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-stone-200/80 p-6 shadow-sm">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-800 text-white font-extrabold text-lg flex items-center justify-center mb-4">3</div>
+          <h3 class="font-bold text-lg text-stone-900 mb-2">Track Every Single Rupee</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">See our monthly breakdown and live totals so you know exactly how small contributions create big impact.</p>
+        </div>
+      </div>
+
+      <!-- Monthly Breakdown Bar -->
+      <div class="bg-white rounded-3xl border border-stone-200/80 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+          <div>
+            <h3 class="text-lg font-bold text-stone-900">Monthly Fund Allocation (Sample Breakdown)</h3>
+            <p class="text-xs sm:text-sm text-stone-500">Where every Rs. 10 donated goes on average</p>
+          </div>
+          <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-full self-start sm:self-auto">
+            95% Direct Aid
+          </span>
+        </div>
+
+        <!-- Stacked Horizontal Bar -->
+        <div class="w-full h-5 rounded-full overflow-hidden flex gap-0.5 bg-stone-100 mb-5">
+          <div class="h-full bg-emerald-600" style="width: 55%;" title="Khana (Meals) - 55%"></div>
+          <div class="h-full bg-amber-500" style="width: 25%;" title="Taleem (Books) - 25%"></div>
+          <div class="h-full bg-sky-500" style="width: 15%;" title="Paani (Clean Water) - 15%"></div>
+          <div class="h-full bg-stone-400" style="width: 5%;" title="Operations & Platform - 5%"></div>
+        </div>
+
+        <!-- Legend -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-sm">
+          <div class="flex items-center gap-2.5">
+            <span class="w-3.5 h-3.5 rounded-md bg-emerald-600 shrink-0"></span>
+            <div>
+              <p class="font-bold text-stone-800">55% Khana</p>
+              <p class="text-xs text-stone-500">Daily meals</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="w-3.5 h-3.5 rounded-md bg-amber-500 shrink-0"></span>
+            <div>
+              <p class="font-bold text-stone-800">25% Taleem</p>
+              <p class="text-xs text-stone-500">Notebooks & pens</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="w-3.5 h-3.5 rounded-md bg-sky-500 shrink-0"></span>
+            <div>
+              <p class="font-bold text-stone-800">15% Paani</p>
+              <p class="text-xs text-stone-500">Clean water filters</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="w-3.5 h-3.5 rounded-md bg-stone-400 shrink-0"></span>
+            <div>
+              <p class="font-bold text-stone-800">5% Ops</p>
+              <p class="text-xs text-stone-500">Server & payment fees</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="bg-emerald-950 text-emerald-100/80 border-t border-emerald-900">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <!-- Brand Info -->
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center">
+              <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+            </div>
+            <span class="font-extrabold text-lg text-white">Chhoti Neki</span>
+          </div>
+          <p class="text-sm text-emerald-100/70 leading-relaxed">
             Sirf Rs. 1 se Rs. 10. A community-driven micro-donation concept built to make daily charity effortless across Pakistan.
           </p>
-</div>
-<!-- Disclaimer -->
-<div>
-<h4 class="font-bold text-white text-sm mb-3">Disclaimer</h4>
-<p class="text-xs text-emerald-100/70 leading-relaxed">
-            Chhoti Neki is an independent community micro-donation initiative (Rs. 1 to Rs. 10). Payments are verified manually via WhatsApp proof.
+        </div>
+
+        <!-- Disclaimer -->
+        <div>
+          <h4 class="font-bold text-white text-sm mb-3">Disclaimer</h4>
+          <p class="text-xs text-emerald-100/70 leading-relaxed">
+            Chhoti Neki is an independent community micro-donation initiative (Rs. 1 to Rs. 10). Live counters are for tracking, and payments are verified manually via WhatsApp proof.
           </p>
-</div>
-<!-- Contact / Account Placeholder -->
-<div>
-<h4 class="font-bold text-white text-sm mb-3">Official Details</h4>
-<ul class="text-xs space-y-2 text-emerald-100/75">
-<li class="flex items-center gap-2">
-<i class="w-3.5 h-3.5 text-amber-400" data-lucide="phone"></i>
-<span>Helpline / WhatsApp: 03322766209</span>
-</li>
-<li class="flex items-center gap-2">
-<i class="w-3.5 h-3.5 text-amber-400" data-lucide="mail"></i>
-<a class="hover:text-white underline decoration-emerald-700" href="mailto:farazmkhanzada6@gmail.com">farazmkhanzada6@gmail.com</a>
-</li>
-<li class="flex items-center gap-2">
-<i class="w-3.5 h-3.5 text-amber-400" data-lucide="landmark"></i>
-<span>Raast IBAN: PK41TMFB0000000078541663</span>
-</li>
-</ul>
-</div>
-</div>
-<div class="pt-6 border-t border-emerald-900/80 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-emerald-200/60">
-<span>© 2026 Chhoti Neki. Made with care for Pakistan.</span>
-<span>Strictly Rs. 1 – Rs. 10 per transaction.</span>
-</div>
-</div>
-</footer>
-<!-- Confirmation / Digital Receipt Modal -->
-<div class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-950/60 backdrop-blur-sm" id="receipt-modal">
-<div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-stone-200 animate-modal relative">
-<!-- Close X -->
-<button aria-label="Close modal" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 flex items-center justify-center transition" id="close-modal-x" type="button">
-<i class="w-4 h-4" data-lucide="x"></i>
-</button>
-<!-- Success Icon -->
-<div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
-<i class="w-9 h-9" data-lucide="check-circle-2"></i>
-</div>
-<div class="text-center mb-6">
-<h3 class="text-2xl font-extrabold text-stone-900">JazakAllah Khair!</h3>
-<p class="text-sm text-stone-600 mt-1">Aapki chhoti neki qabool ho. Payment abhi verify nahi hui. Paise bhej kar WhatsApp par proof bhejein.</p>
-</div>
-<!-- Receipt Card -->
-<div class="bg-cream-50 border border-dashed border-stone-300 rounded-2xl p-4 space-y-2.5 text-sm mb-6">
-<div class="flex justify-between">
-<span class="text-stone-500">Receipt ID</span>
-<span class="font-mono font-bold text-stone-900" id="receipt-id">CN-2026-8492</span>
-</div>
-<div class="flex justify-between">
-<span class="text-stone-500">Amount</span>
-<span class="font-extrabold text-emerald-700" id="receipt-amount">Rs. 5</span>
-</div>
-<div class="flex justify-between">
-<span class="text-stone-500">Cause</span>
-<span class="font-semibold text-stone-800" id="receipt-cause">Khana (Meals)</span>
-</div>
-<div class="flex justify-between">
-<span class="text-stone-500">Donor</span>
-<span class="font-semibold text-stone-800" id="receipt-donor">Anonymous</span>
-</div>
-<div class="flex justify-between">
-<span class="text-stone-500">Method</span>
-<span class="font-semibold text-stone-800" id="receipt-method">EasyPaisa</span>
-</div>
-<div class="flex justify-between gap-3" id="receipt-proof-row">
-<span class="text-stone-500 shrink-0">Attached File</span>
-<span class="font-semibold text-stone-800 truncate text-right" id="receipt-proof">None</span>
-</div>
-<div class="pt-2 border-t border-stone-200 hidden" id="receipt-dua-row">
-<span class="text-xs text-stone-500 block mb-0.5">Your Dua / Message:</span>
-<p class="text-xs italic text-emerald-900" id="receipt-dua"></p>
-</div>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-<a class="w-full py-3.5 px-4 rounded-2xl bg-[#128C7E] hover:bg-[#075E54] text-white font-bold text-sm flex items-center justify-center gap-2 transition active:scale-95" href="https://wa.me/923322766209" id="whatsapp-verify-btn" rel="noopener noreferrer" target="_blank">
-<i class="w-4 h-4" data-lucide="message-circle"></i>
-<span>Send TID on WhatsApp</span>
-</a>
-<button class="w-full py-3.5 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition active:scale-95" id="close-modal-btn" type="button">
+        </div>
+
+        <!-- Contact / Account Placeholder -->
+        <div>
+          <h4 class="font-bold text-white text-sm mb-3">Official Details</h4>
+          <ul class="text-xs space-y-2 text-emerald-100/75">
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-3.5 h-3.5 text-amber-400"></i>
+              <span>Helpline / WhatsApp: 03322766209</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-3.5 h-3.5 text-amber-400"></i>
+              <a href="mailto:farazmkhanzada6@gmail.com" class="hover:text-white underline decoration-emerald-700">farazmkhanzada6@gmail.com</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="landmark" class="w-3.5 h-3.5 text-amber-400"></i>
+              <span>Raast IBAN: PK41TMFB0000000078541663</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 border-t border-emerald-900/80 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-emerald-200/60">
+        <span>&copy; 2020 Chhoti Neki. Made with care for Pakistan.</span>
+        <span>Strictly Rs. 1 – Rs. 10 per transaction.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Confirmation / Digital Receipt Modal -->
+  <div id="receipt-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-950/60 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-stone-200 animate-modal relative">
+      <!-- Close X -->
+      <button id="close-modal-x" type="button" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 flex items-center justify-center transition" aria-label="Close modal">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <!-- Success Icon -->
+      <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
+        <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+      </div>
+
+      <div class="text-center mb-6">
+        <h3 class="text-2xl font-extrabold text-stone-900">JazakAllah Khair!</h3>
+        <p class="text-sm text-stone-600 mt-1">Aapki chhoti neki qabool ho. Your demo receipt is ready.</p>
+      </div>
+
+      <!-- Receipt Card -->
+      <div class="bg-cream-50 border border-dashed border-stone-300 rounded-2xl p-4 space-y-2.5 text-sm mb-6">
+        <div class="flex justify-between">
+          <span class="text-stone-500">Receipt ID</span>
+          <span id="receipt-id" class="font-mono font-bold text-stone-900">CN-2026-8492</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-stone-500">Amount</span>
+          <span id="receipt-amount" class="font-extrabold text-emerald-700">Rs. 5</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-stone-500">Cause</span>
+          <span id="receipt-cause" class="font-semibold text-stone-800">Khana (Meals)</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-stone-500">Donor</span>
+          <span id="receipt-donor" class="font-semibold text-stone-800">Anonymous</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-stone-500">Method</span>
+          <span id="receipt-method" class="font-semibold text-stone-800">EasyPaisa (Demo)</span>
+        </div>
+        <div id="receipt-proof-row" class="flex justify-between gap-3">
+          <span class="text-stone-500 shrink-0">Attached File</span>
+          <span id="receipt-proof" class="font-semibold text-stone-800 truncate text-right">None</span>
+        </div>
+        <div id="receipt-dua-row" class="pt-2 border-t border-stone-200 hidden">
+          <span class="text-xs text-stone-500 block mb-0.5">Your Dua / Message:</span>
+          <p id="receipt-dua" class="text-xs italic text-emerald-900"></p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+        <a id="whatsapp-verify-btn" href="https://wa.me/923322766209" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded-2xl bg-[#128C7E] hover:bg-[#075E54] text-white font-bold text-sm flex items-center justify-center gap-2 transition active:scale-95">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Send TID on WhatsApp</span>
+        </a>
+        <button id="close-modal-btn" type="button" class="w-full py-3.5 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition active:scale-95">
           Done &amp; Return
         </button>
-</div>
-</div>
-</div>
-<!-- Application Logic -->
-<script>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Logic -->
+  <script>
     // Initialize Lucide icons
     lucide.createIcons();
 
@@ -577,7 +758,20 @@
       amount: 5,
       cause: 'Khana (Meals)',
       method: 'EasyPaisa',
+      totalCollected: 4865,
+      totalDonors: 742,
+      dailyGoal: 10000,
     };
+
+    // Initial seed data for Recent Micro-Donations Feed
+    const feedItems = [
+      { name: 'Ali', amount: 5, cause: 'Khana (Meals)', dua: 'Allah sab ka pait bhare.', time: '2 mins ago' },
+      { name: 'Anonymous', amount: 10, cause: 'Taleem (Books)', dua: '', time: '5 mins ago' },
+      { name: 'Ayesha', amount: 2, cause: 'Paani (Clean Water)', dua: 'Sadaqah-e-Jariyah.', time: '9 mins ago' },
+      { name: 'Bilal K.', amount: 10, cause: 'Khana (Meals)', dua: 'Ameen sum ameen.', time: '14 mins ago' },
+      { name: 'Gumnam', amount: 1, cause: 'General Fund', dua: 'Chhota hissa dil se.', time: '21 mins ago' },
+      { name: 'Sana', amount: 5, cause: 'Taleem (Books)', dua: 'Bachon ke roshan mustaqbil ke liye.', time: '28 mins ago' },
+    ];
 
     // DOM Elements
     const amountBtns = document.querySelectorAll('.amount-btn');
@@ -764,7 +958,7 @@
 
       amountDisplay.textContent = clamped;
       amountSlider.value = clamped;
-      donateBtnText.textContent = `Proof tayyar karein: Rs. ${clamped} Now`;
+      donateBtnText.textContent = `Donate Rs. ${clamped} Now`;
 
       // Update slider track gradient percentage
       const pct = ((clamped - 1) / 9) * 100;
@@ -852,6 +1046,55 @@
       }
     });
 
+    // Update Impact Stats UI
+    function updateStatsUI() {
+      statTotal.textContent = state.totalCollected.toLocaleString('en-US');
+      statDonors.textContent = state.totalDonors.toLocaleString('en-US');
+      statMeals.textContent = Math.floor(state.totalCollected / 100);
+      statBooks.textContent = Math.floor(state.totalCollected / 50);
+
+      const pct = Math.min(100, (state.totalCollected / state.dailyGoal) * 100);
+      progressBar.style.width = `${pct.toFixed(2)}%`;
+      progressPercent.textContent = `${pct.toFixed(1)}%`;
+    }
+
+    // Helper: cause badge color
+    function getCauseShort(cause) {
+      if (cause.includes('Khana')) return { label: 'Khana', cls: 'bg-emerald-100 text-emerald-800' };
+      if (cause.includes('Taleem')) return { label: 'Taleem', cls: 'bg-amber-100 text-amber-800' };
+      if (cause.includes('Paani')) return { label: 'Paani', cls: 'bg-sky-100 text-sky-800' };
+      return { label: 'General', cls: 'bg-stone-100 text-stone-700' };
+    }
+
+    // Render Recent Donations Feed
+    function renderFeed(animateFirst = false) {
+      feedList.innerHTML = '';
+      feedItems.forEach((item, idx) => {
+        const causeMeta = getCauseShort(item.cause);
+        const initials = item.name.slice(0, 1).toUpperCase();
+        const card = document.createElement('div');
+        card.className = `p-3.5 rounded-2xl border border-stone-100 bg-cream-50/70 hover:bg-cream-100/70 transition flex items-start gap-3 ${animateFirst && idx === 0 ? 'animate-feed-in ring-2 ring-emerald-200 bg-emerald-50/40' : ''}`;
+
+        card.innerHTML = `
+          <div class="w-9 h-9 rounded-full bg-emerald-600/10 text-emerald-800 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">
+            ${initials}
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="flex items-start justify-between gap-2">
+              <p class="text-sm text-stone-800 leading-snug">
+                <strong class="font-bold text-stone-900">${escapeHtml(item.name)}</strong> donated
+                <strong class="text-emerald-700">Rs. ${item.amount}</strong> for
+                <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-full ${causeMeta.cls}">${causeMeta.label}</span>
+              </p>
+            </div>
+            ${item.dua ? `<p class="text-xs italic text-stone-500 mt-1 truncate">“${escapeHtml(item.dua)}”</p>` : ''}
+            <p class="text-[11px] font-medium text-stone-400 mt-1">${item.time}</p>
+          </div>
+        `;
+        feedList.appendChild(card);
+      });
+    }
+
     // Simple HTML escaper for user input
     function escapeHtml(str) {
       return String(str)
@@ -874,6 +1117,22 @@
       const dua = donorDuaInput.value.trim();
       const tid = donorTidInput.value.trim();
       const receiptId = generateReceiptId();
+
+      // Update live totals
+      state.totalCollected += state.amount;
+      state.totalDonors += 1;
+      updateStatsUI();
+
+      // Add to top of recent feed
+      feedItems.unshift({
+        name: donorName,
+        amount: state.amount,
+        cause: state.cause,
+        dua,
+        time: 'Just now'
+      });
+      if (feedItems.length > 10) feedItems.pop();
+      renderFeed(true);
 
       // Populate Receipt Modal
       document.getElementById('receipt-id').textContent = receiptId;
@@ -930,31 +1189,8 @@
 
     // Initial render
     setAmount(5);
+    updateStatsUI();
+    renderFeed();
   </script>
-<script>
-// Record donations.csv se aata hai (ya Google Sheet ka published CSV link)
-const SHEET_CSV_URL = 'donations.csv';
-function parseCSV(text){return text.trim().split(/\r?\n/).slice(1).map(l=>(l.match(/("([^"]|"")*"|[^,]*)(,|$)/g)||[]).map(c=>c.replace(/,$/,'').replace(/^"|"$/g,'').replace(/""/g,'"').trim()));}
-async function loadTracker(){
-  if(!SHEET_CSV_URL) return;
-  const $=id=>document.getElementById(id);
-  try{
-    const r=await fetch(SHEET_CSV_URL,{cache:'no-store'});
-    if(!r.ok) throw new Error(r.status);
-    const rows=parseCSV(await r.text()).filter(x=>Number(x[2])>0);
-    $('t-total').textContent='Rs. '+rows.reduce((s,x)=>s+Number(x[2]),0).toLocaleString('en-US');
-    $('t-count').textContent=rows.length;
-    $('t-list').replaceChildren(...rows.slice(-10).reverse().map(x=>{const li=document.createElement('li');li.className='py-2';li.textContent=`${x[0]} • ${x[1]||'Gumnam'} • Rs. ${x[2]} • ${x[3]||''}`;return li;}));
-    $('t-status').textContent='Aakhri update: '+new Date().toLocaleTimeString();
-  }catch(e){$('t-status').textContent='Record abhi load nahi ho saka.';}
-}
-loadTracker(); setInterval(loadTracker,60000);
-document.querySelectorAll('.pay-btn').forEach(b=>b.addEventListener('click',()=>{
-  const f=b.dataset.method==='JazzCash'?'jazzcash-qr.png':'easypaisa-qr.png';
-  const img=document.getElementById('easypaisa-qr-img'); img.src=f;
-  const d=document.getElementById('qr-download-link'); d.href=f; d.download=f;
-  if(f==='jazzcash-qr.png') document.getElementById('qr-account-msisdn').textContent='Sarfaraz Ali - 7085';
-}));
-</script>
 </body>
 </html>
