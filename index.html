@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chhoti Neki — Sirf Rs. 1 se Rs. 10</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23059669'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='14' fill='white'%3ECN%3C/text%3E%3C/svg%3E" />
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Inter -->
@@ -201,28 +202,35 @@
           <div>
             <div class="flex items-center gap-2 text-emerald-700 text-xs font-bold uppercase tracking-wider mb-1">
               <span class="w-2 h-2 rounded-full bg-emerald-500 animate-live"></span>
-              Live Impact Tracker (Today)
+              <span id="impact-tracker-label">Verified Impact Tracker</span>
             </div>
             <h2 class="text-xl sm:text-2xl font-bold text-stone-900">Har ek rupiya mil kar badi madad banta hai</h2>
           </div>
-          <div class="text-xs sm:text-sm text-stone-500 bg-cream-100 px-3 py-1.5 rounded-full inline-flex items-center gap-1.5 self-start sm:self-auto">
-            <i data-lucide="info" class="w-3.5 h-3.5 text-amber-600"></i>
-            <span>Rs. 100 = 1 Meal &bull; Rs. 50 = 1 Notebook</span>
+          <div class="flex flex-wrap items-center gap-2 self-start sm:self-auto">
+            <div class="text-xs sm:text-sm text-stone-500 bg-cream-100 px-3 py-1.5 rounded-full inline-flex items-center gap-1.5">
+              <i data-lucide="info" class="w-3.5 h-3.5 text-amber-600"></i>
+              <span>Rs. 100 = 1 Meal &bull; Rs. 50 = 1 Notebook</span>
+            </div>
+            <a href="donations.csv" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-700 hover:text-emerald-800 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200/80 px-3 py-1.5 rounded-full inline-flex items-center gap-1 transition">
+              <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i>
+              <span>View CSV</span>
+            </a>
           </div>
         </div>
 
         <!-- 3 KPI Cards -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
-          <!-- Total Collected Today -->
+          <!-- Total Collected -->
           <div class="bg-emerald-50/70 border border-emerald-100 rounded-2xl p-4 sm:p-5 flex items-center gap-4">
             <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
               <i data-lucide="banknote" class="w-6 h-6"></i>
             </div>
             <div>
-              <p class="text-xs font-semibold text-emerald-800/80 uppercase tracking-wide">Collected Today</p>
+              <p class="text-xs font-semibold text-emerald-800/80 uppercase tracking-wide">Verified Collected</p>
               <p class="text-2xl sm:text-3xl font-extrabold text-emerald-950">
-                Rs. <span id="stat-total">4,865</span>
+                Rs. <span id="stat-total">0</span>
               </p>
+              <p id="stat-pending-note" class="hidden text-[11px] font-semibold text-amber-700 mt-0.5"></p>
             </div>
           </div>
 
@@ -232,9 +240,9 @@
               <i data-lucide="users" class="w-6 h-6"></i>
             </div>
             <div>
-              <p class="text-xs font-semibold text-stone-600 uppercase tracking-wide">Total Donors Today</p>
+              <p class="text-xs font-semibold text-stone-600 uppercase tracking-wide">Verified Donors</p>
               <p class="text-2xl sm:text-3xl font-extrabold text-stone-900">
-                <span id="stat-donors">742</span>
+                <span id="stat-donors">0</span>
               </p>
             </div>
           </div>
@@ -247,23 +255,24 @@
             <div>
               <p class="text-xs font-semibold text-amber-800/90 uppercase tracking-wide">Meals / Notebooks</p>
               <p class="text-2xl sm:text-3xl font-extrabold text-stone-900">
-                <span id="stat-meals">48</span> <span class="text-sm font-semibold text-stone-500">meals</span>
+                <span id="stat-meals">0</span> <span class="text-sm font-semibold text-stone-500">meals</span>
                 <span class="text-stone-300 mx-1">|</span>
-                <span id="stat-books">97</span> <span class="text-sm font-semibold text-stone-500">books</span>
+                <span id="stat-books">0</span> <span class="text-sm font-semibold text-stone-500">books</span>
               </p>
             </div>
           </div>
         </div>
 
-        <!-- Animated Daily Goal Progress Bar -->
+        <!-- Animated Goal Progress Bar -->
         <div>
           <div class="flex items-center justify-between text-xs sm:text-sm font-semibold mb-2">
-            <span class="text-stone-700">Today's Goal: <span class="text-emerald-700">Rs. 10,000</span> (100 Meals)</span>
-            <span id="progress-percent" class="text-emerald-700">48.7%</span>
+            <span class="text-stone-700">Campaign Goal: <span class="text-emerald-700">Rs. 10,000</span> (100 Meals)</span>
+            <span id="progress-percent" class="text-emerald-700">0.0%</span>
           </div>
           <div class="w-full h-3.5 bg-stone-100 rounded-full overflow-hidden border border-stone-200/60">
-            <div id="progress-bar" class="h-full bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-full transition-all duration-700 ease-out" style="width: 48.65%;"></div>
+            <div id="progress-bar" class="h-full bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-full transition-all duration-700 ease-out" style="width: 0%;"></div>
           </div>
+          <p id="csv-sync-status" class="text-[11px] text-stone-400 mt-2">Loading verified records from donations.csv…</p>
         </div>
       </div>
     </section>
@@ -361,7 +370,7 @@
 
           <!-- Local Pakistan Payment Method Selector -->
           <div class="mb-6">
-            <label class="block text-sm font-bold text-stone-800 mb-3">Payment Method <span class="text-xs font-normal text-stone-500">(Easypaisa QR Ready)</span></label>
+            <label class="block text-sm font-bold text-stone-800 mb-3">Payment Method <span class="text-xs font-normal text-stone-500">(EasyPaisa &amp; JazzCash QR Ready)</span></label>
             <div class="grid grid-cols-3 gap-2.5">
               <!-- EasyPaisa -->
               <button type="button" data-method="EasyPaisa" class="pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-emerald-600 bg-emerald-50 text-emerald-900 font-bold text-xs sm:text-sm transition">
@@ -382,18 +391,24 @@
               </button>
             </div>
 
-            <!-- Easypaisa QR Payment Box (Sarfaraz Ali) -->
+            <!-- QR Payment Box (EasyPaisa / JazzCash / Raast) -->
             <div id="qr-payment-panel" class="mt-4 bg-cream-50 border border-emerald-200/90 rounded-2xl p-4">
               <div class="flex flex-col sm:flex-row items-center gap-4">
-                <!-- QR Preview Frame: loads easypaisa-qr.png when hosted, with clean SVG fallback -->
-                <div class="w-36 h-36 bg-white rounded-2xl border border-stone-200 p-2 flex items-center justify-center shrink-0 shadow-sm relative">
+                <!-- QR Preview Frame: preloads both QR images for instant switching; SVG fallback only if active QR fails -->
+                <div class="w-40 h-44 bg-white rounded-2xl border border-stone-200 p-2 flex items-center justify-center shrink-0 shadow-sm relative">
                   <img
                     id="easypaisa-qr-img"
                     src="easypaisa-qr.png"
-                    alt="Sarfaraz Ali Easypaisa QR Code"
+                    alt="Sarfaraz Ali EasyPaisa QR Code"
+                    class="w-full h-full object-contain rounded-xl"
+                  />
+                  <img
+                    id="jazzcash-qr-img"
+                    src="jazzcash-qr.png"
+                    alt="Sarfaraz Ali JazzCash QR Code"
                     class="w-full h-full object-contain rounded-xl hidden"
                   />
-                  <svg id="easypaisa-qr-fallback" viewBox="0 0 21 21" class="w-full h-full" shape-rendering="crispEdges" aria-label="Easypaisa QR Fallback">
+                  <svg id="payment-qr-fallback" viewBox="0 0 21 21" class="w-full h-full hidden" shape-rendering="crispEdges" aria-label="Payment QR Unavailable">
                     <!-- Finder patterns -->
                     <rect x="0" y="0" width="7" height="7" fill="#111827"/>
                     <rect x="1" y="1" width="5" height="5" fill="#FFFFFF"/>
@@ -407,7 +422,7 @@
                     <rect x="1" y="15" width="5" height="5" fill="#FFFFFF"/>
                     <rect x="2" y="16" width="3" height="3" fill="#111827"/>
 
-                    <!-- Timing & pattern blocks matching uploaded screenshot -->
+                    <!-- Timing & pattern blocks -->
                     <rect x="8" y="1" width="1" height="1" fill="#111827"/>
                     <rect x="10" y="1" width="2" height="1" fill="#111827"/>
                     <rect x="9" y="2" width="1" height="2" fill="#111827"/>
@@ -435,7 +450,7 @@
 
                 <!-- Account Details & Actions -->
                 <div class="flex-1 w-full text-center sm:text-left">
-                  <div class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5">
+                  <div id="qr-badge" class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5">
                     <span id="qr-badge-label">easypaisa QR</span>
                   </div>
                   <h4 id="qr-account-title" class="text-base font-extrabold text-stone-900">SARFARAZ ALI</h4>
@@ -459,14 +474,9 @@
                   </div>
 
                   <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                    <label class="inline-flex items-center gap-1.5 bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-300 text-xs font-bold px-3 py-1.5 rounded-xl cursor-pointer transition">
-                      <i data-lucide="upload" class="w-3.5 h-3.5"></i>
-                      <span>Attach QR Image</span>
-                      <input id="qr-upload-input" type="file" accept="image/*" class="hidden" />
-                    </label>
                     <a id="qr-download-link" href="easypaisa-qr.png" download="easypaisa-qr.png" class="inline-flex items-center gap-1.5 bg-white hover:bg-stone-100 text-stone-700 border border-stone-300 text-xs font-bold px-3 py-1.5 rounded-xl transition">
                       <i data-lucide="download" class="w-3.5 h-3.5"></i>
-                      <span>Download QR</span>
+                      <span id="qr-download-label">Download EasyPaisa QR</span>
                     </a>
                   </div>
                 </div>
@@ -475,7 +485,7 @@
 
             <!-- Optional TID / Transaction ID input for WhatsApp verification -->
             <div class="mt-3">
-              <label for="donor-tid" class="block text-xs font-bold text-stone-700 mb-1">Easypaisa TID / Transaction ID (Optional for WhatsApp)</label>
+              <label id="donor-tid-label" for="donor-tid" class="block text-xs font-bold text-stone-700 mb-1">EasyPaisa TID / Transaction ID (Optional for WhatsApp)</label>
               <input id="donor-tid" type="text" maxlength="30" placeholder="e.g., 12345678901" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 bg-cream-50 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-white transition" />
             </div>
           </div>
@@ -485,10 +495,13 @@
             <div class="flex items-center justify-between gap-2 mb-2">
               <label for="proof-file" class="text-sm font-bold text-stone-800 flex items-center gap-1.5">
                 <i data-lucide="paperclip" class="w-4 h-4 text-emerald-600"></i>
-                <span>Attach your file (Payment Proof)</span>
+                <span>Attach Payment Proof (Optional)</span>
               </label>
               <span class="text-[11px] font-semibold text-stone-500">Max 5 MB &bull; Image/PDF</span>
             </div>
+            <p class="text-[11px] text-stone-500 mb-3">
+              WhatsApp links cannot auto-attach files. Select your screenshot here to preview its name, then attach the same file manually inside WhatsApp chat.
+            </p>
 
             <div class="flex flex-col sm:flex-row sm:items-center gap-3">
               <label for="proof-file" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-300 text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl cursor-pointer transition shrink-0">
@@ -539,7 +552,7 @@
               <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-live"></span>
               <h3 class="text-lg font-bold text-stone-900">Recent Micro-Donations</h3>
             </div>
-            <span class="text-xs font-semibold text-stone-500 bg-cream-100 px-2.5 py-1 rounded-full">Live Feed</span>
+            <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-2.5 py-1 rounded-full">CSV Feed</span>
           </div>
 
           <div id="donation-feed-list" class="space-y-3 max-h-[540px] overflow-y-auto pr-1">
@@ -655,11 +668,11 @@
         <div>
           <h4 class="font-bold text-white text-sm mb-3">Disclaimer</h4>
           <p class="text-xs text-emerald-100/70 leading-relaxed">
-            Chhoti Neki is an independent community micro-donation initiative (Rs. 1 to Rs. 10). Live counters are for tracking, and payments are verified manually via WhatsApp proof.
+            Chhoti Neki is an independent community micro-donation initiative (Rs. 1 to Rs. 10). Verified totals are loaded directly from our public <a href="donations.csv" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">donations.csv</a> ledger, and payments are verified manually via WhatsApp proof.
           </p>
         </div>
 
-        <!-- Contact / Account Placeholder -->
+        <!-- Contact / Account Details -->
         <div>
           <h4 class="font-bold text-white text-sm mb-3">Official Details</h4>
           <ul class="text-xs space-y-2 text-emerald-100/75">
@@ -680,7 +693,7 @@
       </div>
 
       <div class="pt-6 border-t border-emerald-900/80 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-emerald-200/60">
-        <span>&copy; 2020 Chhoti Neki. Made with care for Pakistan.</span>
+        <span>&copy; <span id="copyright-year">2026</span> Chhoti Neki. Made with care for Pakistan.</span>
         <span>Strictly Rs. 1 – Rs. 10 per transaction.</span>
       </div>
     </div>
@@ -701,14 +714,14 @@
 
       <div class="text-center mb-6">
         <h3 class="text-2xl font-extrabold text-stone-900">JazakAllah Khair!</h3>
-        <p class="text-sm text-stone-600 mt-1">Aapki chhoti neki qabool ho. Your demo receipt is ready.</p>
+        <p class="text-sm text-stone-600 mt-1">Aapki chhoti neki qabool ho. Your receipt is ready—please share your payment proof on WhatsApp for verification.</p>
       </div>
 
       <!-- Receipt Card -->
-      <div class="bg-cream-50 border border-dashed border-stone-300 rounded-2xl p-4 space-y-2.5 text-sm mb-6">
+      <div class="bg-cream-50 border border-dashed border-stone-300 rounded-2xl p-4 space-y-2.5 text-sm mb-4">
         <div class="flex justify-between">
           <span class="text-stone-500">Receipt ID</span>
-          <span id="receipt-id" class="font-mono font-bold text-stone-900">CN-2026-8492</span>
+          <span id="receipt-id" class="font-mono font-bold text-stone-900">CN-2026-0000</span>
         </div>
         <div class="flex justify-between">
           <span class="text-stone-500">Amount</span>
@@ -724,7 +737,7 @@
         </div>
         <div class="flex justify-between">
           <span class="text-stone-500">Method</span>
-          <span id="receipt-method" class="font-semibold text-stone-800">EasyPaisa (Demo)</span>
+          <span id="receipt-method" class="font-semibold text-stone-800">EasyPaisa (SARFARAZ ALI)</span>
         </div>
         <div id="receipt-proof-row" class="flex justify-between gap-3">
           <span class="text-stone-500 shrink-0">Attached File</span>
@@ -735,6 +748,10 @@
           <p id="receipt-dua" class="text-xs italic text-emerald-900"></p>
         </div>
       </div>
+
+      <p id="receipt-wa-hint" class="text-[11px] text-amber-800 bg-amber-50 border border-amber-200/80 rounded-xl px-3 py-2 mb-4 text-center">
+        Note: WhatsApp will open with your details pre-filled. Please attach your payment screenshot manually inside the chat.
+      </p>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         <a id="whatsapp-verify-btn" href="https://wa.me/923322766209" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded-2xl bg-[#128C7E] hover:bg-[#075E54] text-white font-bold text-sm flex items-center justify-center gap-2 transition active:scale-95">
@@ -753,25 +770,89 @@
     // Initialize Lucide icons
     lucide.createIcons();
 
+    // Dynamic copyright year
+    const copyrightYearEl = document.getElementById('copyright-year');
+    if (copyrightYearEl) copyrightYearEl.textContent = new Date().getFullYear();
+
+    // Constants
+    const RAAST_IBAN = 'PK41TMFB0000000078541663';
+    const PENDING_STORAGE_KEY = 'chhoti_neki_pending_donations_v1';
+    const PAYMENT_METHODS = {
+      EasyPaisa: {
+        qrSrc: 'easypaisa-qr.png',
+        qrDownload: 'easypaisa-qr.png',
+        qrAlt: 'Sarfaraz Ali EasyPaisa QR Code',
+        downloadLabel: 'Download EasyPaisa QR',
+        badgeText: 'easypaisa QR',
+        badgeClass: 'inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5',
+        title: 'SARFARAZ ALI',
+        subtitle: 'MSISDN: *******7085',
+        tidLabel: 'EasyPaisa TID / Transaction ID (Optional for WhatsApp)',
+        showIban: false,
+        hoverClass: 'hover:border-emerald-400',
+        waDetail: 'EasyPaisa (*******7085)',
+      },
+      JazzCash: {
+        qrSrc: 'jazzcash-qr.png',
+        qrDownload: 'jazzcash-qr.png',
+        qrAlt: 'Sarfaraz Ali JazzCash QR Code',
+        downloadLabel: 'Download JazzCash QR',
+        badgeText: 'JazzCash QR',
+        badgeClass: 'inline-flex items-center gap-1.5 bg-amber-100 text-amber-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5',
+        title: 'SARFARAZ ALI',
+        subtitle: 'Account ending in 7085',
+        tidLabel: 'JazzCash TID / Transaction ID (Optional for WhatsApp)',
+        showIban: false,
+        hoverClass: 'hover:border-amber-400',
+        waDetail: 'JazzCash (*******7085)',
+      },
+      'Raast ID': {
+        qrSrc: 'easypaisa-qr.png',
+        qrDownload: 'easypaisa-qr.png',
+        qrAlt: 'Sarfaraz Ali Telenor Microfinance Bank / EasyPaisa QR Code',
+        downloadLabel: 'Download EasyPaisa QR',
+        badgeText: 'Raast ID / IBAN',
+        badgeClass: 'inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5',
+        title: 'SARFARAZ ALI',
+        subtitle: 'Telenor Microfinance Bank / EasyPaisa',
+        tidLabel: 'Raast / Bank Reference ID (Optional for WhatsApp)',
+        showIban: true,
+        hoverClass: 'hover:border-emerald-400',
+        waDetail: `Raast ID / IBAN (${RAAST_IBAN})`,
+      }
+    };
+
     // App State
     const state = {
       amount: 5,
       cause: 'Khana (Meals)',
       method: 'EasyPaisa',
-      totalCollected: 4865,
-      totalDonors: 742,
+      totalCollected: 0,
+      totalDonors: 0,
       dailyGoal: 10000,
     };
 
-    // Initial seed data for Recent Micro-Donations Feed
-    const feedItems = [
-      { name: 'Ali', amount: 5, cause: 'Khana (Meals)', dua: 'Allah sab ka pait bhare.', time: '2 mins ago' },
-      { name: 'Anonymous', amount: 10, cause: 'Taleem (Books)', dua: '', time: '5 mins ago' },
-      { name: 'Ayesha', amount: 2, cause: 'Paani (Clean Water)', dua: 'Sadaqah-e-Jariyah.', time: '9 mins ago' },
-      { name: 'Bilal K.', amount: 10, cause: 'Khana (Meals)', dua: 'Ameen sum ameen.', time: '14 mins ago' },
-      { name: 'Gumnam', amount: 1, cause: 'General Fund', dua: 'Chhota hissa dil se.', time: '21 mins ago' },
-      { name: 'Sana', amount: 5, cause: 'Taleem (Books)', dua: 'Bachon ke roshan mustaqbil ke liye.', time: '28 mins ago' },
-    ];
+    // Verified records from donations.csv & user's own pending records from localStorage
+    let verifiedItems = [];
+    let pendingItems = loadPendingItems();
+
+    function loadPendingItems() {
+      try {
+        const raw = localStorage.getItem(PENDING_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (err) {
+        return [];
+      }
+    }
+
+    function savePendingItems() {
+      try {
+        localStorage.setItem(PENDING_STORAGE_KEY, JSON.stringify(pendingItems.slice(0, 10)));
+      } catch (err) {
+        // Ignore storage quota/privacy mode errors
+      }
+    }
 
     // DOM Elements
     const amountBtns = document.querySelectorAll('.amount-btn');
@@ -791,8 +872,10 @@
     const statDonors = document.getElementById('stat-donors');
     const statMeals = document.getElementById('stat-meals');
     const statBooks = document.getElementById('stat-books');
+    const statPendingNote = document.getElementById('stat-pending-note');
     const progressBar = document.getElementById('progress-bar');
     const progressPercent = document.getElementById('progress-percent');
+    const csvSyncStatus = document.getElementById('csv-sync-status');
 
     const feedList = document.getElementById('donation-feed-list');
 
@@ -801,39 +884,61 @@
     const closeModalBtn = document.getElementById('close-modal-btn');
     const whatsappVerifyBtn = document.getElementById('whatsapp-verify-btn');
     const donorTidInput = document.getElementById('donor-tid');
+    const donorTidLabel = document.getElementById('donor-tid-label');
 
-    const qrImg = document.getElementById('easypaisa-qr-img');
-    const qrFallback = document.getElementById('easypaisa-qr-fallback');
-    const qrUploadInput = document.getElementById('qr-upload-input');
+    const easypaisaQrImg = document.getElementById('easypaisa-qr-img');
+    const jazzcashQrImg = document.getElementById('jazzcash-qr-img');
+    const qrFallback = document.getElementById('payment-qr-fallback');
     const qrDownloadLink = document.getElementById('qr-download-link');
+    const qrDownloadLabel = document.getElementById('qr-download-label');
+    const qrBadge = document.getElementById('qr-badge');
     const qrBadgeLabel = document.getElementById('qr-badge-label');
     const qrAccountTitle = document.getElementById('qr-account-title');
     const qrAccountMsisdn = document.getElementById('qr-account-msisdn');
     const ibanCopyBox = document.getElementById('iban-copy-box');
     const copyIbanBtn = document.getElementById('copy-iban-btn');
     const copyIbanLabel = document.getElementById('copy-iban-label');
-    const RAAST_IBAN = 'PK41TMFB0000000078541663';
 
-    // One-tap Copy IBAN button (uses execCommand for iFrame compatibility)
-    copyIbanBtn.addEventListener('click', () => {
+    // Modern clipboard copy with fallback for non-HTTPS / iframe contexts
+    function showCopyFeedback(ok) {
+      copyIbanLabel.textContent = ok ? 'Copied!' : 'Copy failed';
+      if (ok) {
+        copyIbanBtn.classList.replace('bg-emerald-600', 'bg-amber-600');
+      }
+      setTimeout(() => {
+        copyIbanLabel.textContent = 'Copy IBAN';
+        copyIbanBtn.classList.replace('bg-amber-600', 'bg-emerald-600');
+      }, 2000);
+    }
+
+    function fallbackCopyText(text) {
       const tempInput = document.createElement('textarea');
-      tempInput.value = RAAST_IBAN;
+      tempInput.value = text;
       tempInput.style.position = 'fixed';
       tempInput.style.opacity = '0';
       document.body.appendChild(tempInput);
       tempInput.select();
+      let copied = false;
       try {
-        document.execCommand('copy');
-        copyIbanLabel.textContent = 'Copied!';
-        copyIbanBtn.classList.replace('bg-emerald-600', 'bg-amber-600');
-        setTimeout(() => {
-          copyIbanLabel.textContent = 'Copy IBAN';
-          copyIbanBtn.classList.replace('bg-amber-600', 'bg-emerald-600');
-        }, 2000);
+        copied = document.execCommand('copy');
       } catch (err) {
-        copyIbanLabel.textContent = 'Copy failed';
+        copied = false;
       }
       document.body.removeChild(tempInput);
+      return copied;
+    }
+
+    copyIbanBtn.addEventListener('click', async () => {
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(RAAST_IBAN);
+          showCopyFeedback(true);
+          return;
+        } catch (err) {
+          // Fall through to execCommand fallback
+        }
+      }
+      showCopyFeedback(fallbackCopyText(RAAST_IBAN));
     });
 
     // Proof file uploader DOM elements
@@ -907,12 +1012,12 @@
 
       attachedProofName = file.name;
       proofError.classList.add('hidden');
-      proofStatus.textContent = `Attached: ${file.name}`;
+      proofStatus.textContent = `Selected: ${file.name}`;
       clearProofBtn.classList.remove('hidden');
 
       proofPreviewBox.classList.remove('hidden');
       proofMetaName.textContent = file.name;
-      proofMetaSize.textContent = `${formatFileSize(file.size)} • Ready for WhatsApp`;
+      proofMetaSize.textContent = `${formatFileSize(file.size)} • Remember to attach this file in WhatsApp`;
 
       if (isImage) {
         attachedProofObjectUrl = URL.createObjectURL(file);
@@ -928,28 +1033,61 @@
 
     clearProofBtn.addEventListener('click', () => resetProofUpload());
 
-    // Automatically show easypaisa-qr.png if present; keep crisp SVG fallback otherwise
-    qrImg.addEventListener('load', () => {
-      qrImg.classList.remove('hidden');
-      qrFallback.classList.add('hidden');
-      qrDownloadLink.href = qrImg.src;
-    });
-    qrImg.addEventListener('error', () => {
-      qrImg.classList.add('hidden');
-      qrFallback.classList.remove('hidden');
+    // Cache-safe QR visibility sync (handles already-cached images on initial load)
+    function getActiveQrImg() {
+      return state.method === 'JazzCash' ? jazzcashQrImg : easypaisaQrImg;
+    }
+
+    function syncQrVisibility() {
+      const activeImg = getActiveQrImg();
+      const inactiveImg = activeImg === jazzcashQrImg ? easypaisaQrImg : jazzcashQrImg;
+
+      inactiveImg.classList.add('hidden');
+      if (activeImg.complete && activeImg.naturalWidth === 0) {
+        activeImg.classList.add('hidden');
+        qrFallback.classList.remove('hidden');
+      } else {
+        activeImg.classList.remove('hidden');
+        qrFallback.classList.add('hidden');
+      }
+    }
+
+    [easypaisaQrImg, jazzcashQrImg].forEach(img => {
+      img.addEventListener('load', () => {
+        if (img === getActiveQrImg()) syncQrVisibility();
+      });
+      img.addEventListener('error', () => {
+        if (img === getActiveQrImg()) syncQrVisibility();
+      });
     });
 
-    // Allow user to attach/preview their uploaded QR screenshot locally
-    qrUploadInput.addEventListener('change', (e) => {
-      const file = e.target.files && e.target.files[0];
-      if (!file) return;
-      const objectUrl = URL.createObjectURL(file);
-      qrImg.src = objectUrl;
-      qrDownloadLink.href = objectUrl;
-      qrDownloadLink.download = file.name || 'easypaisa-qr.png';
-      qrImg.classList.remove('hidden');
-      qrFallback.classList.add('hidden');
-    });
+    function selectPaymentMethod(method) {
+      const cfg = PAYMENT_METHODS[method] || PAYMENT_METHODS.EasyPaisa;
+      state.method = PAYMENT_METHODS[method] ? method : 'EasyPaisa';
+
+      payBtns.forEach(b => {
+        const bMethod = b.dataset.method;
+        const bCfg = PAYMENT_METHODS[bMethod] || PAYMENT_METHODS.EasyPaisa;
+        if (bMethod === state.method) {
+          b.className = 'pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-emerald-600 bg-emerald-50 text-emerald-900 font-bold text-xs sm:text-sm transition';
+        } else {
+          b.className = `pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 ${bCfg.hoverClass} font-bold text-xs sm:text-sm transition`;
+        }
+      });
+
+      qrBadge.className = cfg.badgeClass;
+      qrBadgeLabel.textContent = cfg.badgeText;
+      qrAccountTitle.textContent = cfg.title;
+      qrAccountMsisdn.textContent = cfg.subtitle;
+      donorTidLabel.textContent = cfg.tidLabel;
+      ibanCopyBox.classList.toggle('hidden', !cfg.showIban);
+
+      syncQrVisibility();
+
+      qrDownloadLink.href = cfg.qrDownload;
+      qrDownloadLink.download = cfg.qrDownload;
+      qrDownloadLabel.textContent = cfg.downloadLabel;
+    }
 
     // Update Amount UI (strictly clamped between 1 and 10)
     function setAmount(val) {
@@ -1002,34 +1140,7 @@
 
     // Payment Method Selector
     payBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        state.method = btn.dataset.method;
-        payBtns.forEach(b => {
-          if (b === btn) {
-            b.className = 'pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-emerald-600 bg-emerald-50 text-emerald-900 font-bold text-xs sm:text-sm transition';
-          } else {
-            b.className = 'pay-btn flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-2xl border-2 border-stone-200 bg-white text-stone-700 hover:border-emerald-300 font-bold text-xs sm:text-sm transition';
-          }
-        });
-
-        // Update QR panel labels based on selected method
-        if (state.method === 'EasyPaisa') {
-          qrBadgeLabel.textContent = 'easypaisa QR';
-          qrAccountTitle.textContent = 'SARFARAZ ALI';
-          qrAccountMsisdn.textContent = 'MSISDN: *******7085';
-          ibanCopyBox.classList.add('hidden');
-        } else if (state.method === 'JazzCash') {
-          qrBadgeLabel.textContent = 'JazzCash / QR';
-          qrAccountTitle.textContent = 'SARFARAZ ALI';
-          qrAccountMsisdn.textContent = 'Use EasyPaisa QR (*******7085) or Raast IBAN';
-          ibanCopyBox.classList.add('hidden');
-        } else {
-          qrBadgeLabel.textContent = 'Raast ID / IBAN';
-          qrAccountTitle.textContent = 'SARFARAZ ALI';
-          qrAccountMsisdn.textContent = 'Telenor Microfinance Bank / Easypaisa';
-          ibanCopyBox.classList.remove('hidden');
-        }
-      });
+      btn.addEventListener('click', () => selectPaymentMethod(btn.dataset.method));
     });
 
     // Anonymous Toggle
@@ -1046,12 +1157,123 @@
       }
     });
 
+    // Simple HTML escaper for user & CSV input
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // Minimal RFC-4180 style CSV parser supporting quoted commas & escaped quotes
+    function parseCsv(text) {
+      const rows = [];
+      let row = [];
+      let field = '';
+      let inQuotes = false;
+
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        const next = text[i + 1];
+
+        if (inQuotes) {
+          if (ch === '"' && next === '"') {
+            field += '"';
+            i++;
+          } else if (ch === '"') {
+            inQuotes = false;
+          } else {
+            field += ch;
+          }
+        } else if (ch === '"') {
+          inQuotes = true;
+        } else if (ch === ',') {
+          row.push(field.trim());
+          field = '';
+        } else if (ch === '\n' || ch === '\r') {
+          if (ch === '\r' && next === '\n') i++;
+          row.push(field.trim());
+          if (row.some(cell => cell !== '')) rows.push(row);
+          row = [];
+          field = '';
+        } else {
+          field += ch;
+        }
+      }
+      row.push(field.trim());
+      if (row.some(cell => cell !== '')) rows.push(row);
+      return rows;
+    }
+
+    function parseAmount(raw) {
+      const cleaned = String(raw ?? '').replace(/[^0-9.]/g, '');
+      const num = parseFloat(cleaned);
+      return Number.isFinite(num) && num > 0 ? Math.round(num) : 0;
+    }
+
+    // Load verified donations from donations.csv
+    async function loadVerifiedDonations() {
+      try {
+        const res = await fetch(`donations.csv?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const csvText = await res.text();
+        const rows = parseCsv(csvText);
+
+        // Skip header row if present
+        const dataRows = rows.length > 0 && /amount/i.test(rows[0].join(','))
+          ? rows.slice(1)
+          : rows;
+
+        verifiedItems = dataRows
+          .map(cols => {
+            const amount = parseAmount(cols[2]);
+            if (amount <= 0) return null;
+            return {
+              time: cols[0] || 'Verified',
+              name: cols[1] || 'Anonymous',
+              amount,
+              cause: cols[3] || 'General Fund',
+              dua: cols[4] || '',
+              pending: false,
+            };
+          })
+          .filter(Boolean)
+          .reverse(); // Newest appended CSV rows shown first
+
+        state.totalCollected = verifiedItems.reduce((sum, item) => sum + item.amount, 0);
+        state.totalDonors = verifiedItems.length;
+
+        csvSyncStatus.textContent = verifiedItems.length > 0
+          ? `Synced ${verifiedItems.length} verified record${verifiedItems.length === 1 ? '' : 's'} from donations.csv.`
+          : 'Synced with donations.csv — 0 verified donations recorded yet.';
+      } catch (err) {
+        verifiedItems = [];
+        state.totalCollected = 0;
+        state.totalDonors = 0;
+        csvSyncStatus.textContent = 'Could not fetch donations.csv (open via HTTP/GitHub Pages to sync live ledger).';
+      }
+
+      updateStatsUI();
+      renderFeed();
+    }
+
     // Update Impact Stats UI
     function updateStatsUI() {
       statTotal.textContent = state.totalCollected.toLocaleString('en-US');
       statDonors.textContent = state.totalDonors.toLocaleString('en-US');
       statMeals.textContent = Math.floor(state.totalCollected / 100);
       statBooks.textContent = Math.floor(state.totalCollected / 50);
+
+      const pendingSum = pendingItems.reduce((sum, item) => sum + (Number(item.amount) || 0), 0);
+      if (pendingSum > 0) {
+        statPendingNote.textContent = `+ Rs. ${pendingSum.toLocaleString('en-US')} pending verification (your browser)`;
+        statPendingNote.classList.remove('hidden');
+      } else {
+        statPendingNote.textContent = '';
+        statPendingNote.classList.add('hidden');
+      }
 
       const pct = Math.min(100, (state.totalCollected / state.dailyGoal) * 100);
       progressBar.style.width = `${pct.toFixed(2)}%`;
@@ -1060,54 +1282,63 @@
 
     // Helper: cause badge color
     function getCauseShort(cause) {
-      if (cause.includes('Khana')) return { label: 'Khana', cls: 'bg-emerald-100 text-emerald-800' };
-      if (cause.includes('Taleem')) return { label: 'Taleem', cls: 'bg-amber-100 text-amber-800' };
-      if (cause.includes('Paani')) return { label: 'Paani', cls: 'bg-sky-100 text-sky-800' };
+      const c = String(cause || '');
+      if (c.includes('Khana')) return { label: 'Khana', cls: 'bg-emerald-100 text-emerald-800' };
+      if (c.includes('Taleem')) return { label: 'Taleem', cls: 'bg-amber-100 text-amber-800' };
+      if (c.includes('Paani')) return { label: 'Paani', cls: 'bg-sky-100 text-sky-800' };
       return { label: 'General', cls: 'bg-stone-100 text-stone-700' };
     }
 
-    // Render Recent Donations Feed
+    // Render Recent Donations Feed (user's pending items + verified CSV items)
     function renderFeed(animateFirst = false) {
       feedList.innerHTML = '';
-      feedItems.forEach((item, idx) => {
+      const combined = [...pendingItems, ...verifiedItems].slice(0, 12);
+
+      if (combined.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'text-center py-10 px-4 rounded-2xl border border-dashed border-stone-200 bg-cream-50/70';
+        empty.innerHTML = `
+          <p class="text-sm font-bold text-stone-700 mb-1">Abhi koi verified donation record nahi hui</p>
+          <p class="text-xs text-stone-500">Pehli Chhoti Neki aap ki ho sakti hai! WhatsApp verification ke baad entries <code class="font-mono text-emerald-700">donations.csv</code> se yahan show hongi.</p>
+        `;
+        feedList.appendChild(empty);
+        return;
+      }
+
+      combined.forEach((item, idx) => {
         const causeMeta = getCauseShort(item.cause);
-        const initials = item.name.slice(0, 1).toUpperCase();
+        const safeName = (item.name || 'Anonymous').trim() || 'Anonymous';
+        const initials = escapeHtml(safeName.slice(0, 1).toUpperCase());
+        const amount = Number(item.amount) || 0;
         const card = document.createElement('div');
-        card.className = `p-3.5 rounded-2xl border border-stone-100 bg-cream-50/70 hover:bg-cream-100/70 transition flex items-start gap-3 ${animateFirst && idx === 0 ? 'animate-feed-in ring-2 ring-emerald-200 bg-emerald-50/40' : ''}`;
+        card.className = `p-3.5 rounded-2xl border ${item.pending ? 'border-amber-200 bg-amber-50/50' : 'border-stone-100 bg-cream-50/70'} hover:bg-cream-100/70 transition flex items-start gap-3 ${animateFirst && idx === 0 ? 'animate-feed-in ring-2 ring-emerald-200' : ''}`;
 
         card.innerHTML = `
-          <div class="w-9 h-9 rounded-full bg-emerald-600/10 text-emerald-800 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">
+          <div class="w-9 h-9 rounded-full ${item.pending ? 'bg-amber-500/15 text-amber-800' : 'bg-emerald-600/10 text-emerald-800'} font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">
             ${initials}
           </div>
           <div class="flex-1 min-w-0">
             <div class="flex items-start justify-between gap-2">
               <p class="text-sm text-stone-800 leading-snug">
-                <strong class="font-bold text-stone-900">${escapeHtml(item.name)}</strong> donated
-                <strong class="text-emerald-700">Rs. ${item.amount}</strong> for
+                <strong class="font-bold text-stone-900">${escapeHtml(safeName)}</strong> donated
+                <strong class="text-emerald-700">Rs. ${amount}</strong> for
                 <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-full ${causeMeta.cls}">${causeMeta.label}</span>
+                ${item.pending ? '<span class="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 ml-1">Pending WhatsApp</span>' : ''}
               </p>
             </div>
             ${item.dua ? `<p class="text-xs italic text-stone-500 mt-1 truncate">“${escapeHtml(item.dua)}”</p>` : ''}
-            <p class="text-[11px] font-medium text-stone-400 mt-1">${item.time}</p>
+            <p class="text-[11px] font-medium text-stone-400 mt-1">${escapeHtml(item.time || 'Verified')}</p>
           </div>
         `;
         feedList.appendChild(card);
       });
     }
 
-    // Simple HTML escaper for user input
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-    }
-
-    // Generate Receipt ID
+    // Generate Receipt ID with current year
     function generateReceiptId() {
+      const year = new Date().getFullYear();
       const rand = Math.floor(1000 + Math.random() * 9000);
-      return `CN-2026-${rand}`;
+      return `CN-${year}-${rand}`;
     }
 
     // Handle Donate Button Click
@@ -1117,21 +1348,21 @@
       const dua = donorDuaInput.value.trim();
       const tid = donorTidInput.value.trim();
       const receiptId = generateReceiptId();
+      const cfg = PAYMENT_METHODS[state.method] || PAYMENT_METHODS.EasyPaisa;
 
-      // Update live totals
-      state.totalCollected += state.amount;
-      state.totalDonors += 1;
-      updateStatsUI();
-
-      // Add to top of recent feed
-      feedItems.unshift({
+      // Save as pending local entry until verified and added to donations.csv
+      pendingItems.unshift({
         name: donorName,
         amount: state.amount,
         cause: state.cause,
         dua,
-        time: 'Just now'
+        time: `${receiptId} • Submitted just now`,
+        pending: true,
       });
-      if (feedItems.length > 10) feedItems.pop();
+      if (pendingItems.length > 10) pendingItems.pop();
+      savePendingItems();
+
+      updateStatsUI();
       renderFeed(true);
 
       // Populate Receipt Modal
@@ -1143,18 +1374,17 @@
       document.getElementById('receipt-proof').textContent = attachedProofName || 'None';
 
       // Build WhatsApp verification message for 03322766209
-      const methodDetail = state.method === 'Raast ID'
-        ? `Raast ID / IBAN (${RAAST_IBAN})`
-        : `${state.method} (*******7085)`;
       const waText = [
         `Assalam-o-Alaikum, Chhoti Neki Donation Confirmation:`,
         `Receipt: ${receiptId}`,
         `Amount: Rs. ${state.amount}`,
         `Cause: ${state.cause}`,
         `Donor: ${donorName}`,
-        `Method: ${methodDetail}`,
+        `Method: ${cfg.waDetail}`,
         tid ? `TID: ${tid}` : `TID: [Attach Screenshot]`,
-        attachedProofName ? `Attached Proof: ${attachedProofName}` : `Attached Proof: None`,
+        attachedProofName
+          ? `Attached Proof: ${attachedProofName} (attaching manually below)`
+          : `Attached Proof: None`,
         dua ? `Dua: ${dua}` : ``
       ].filter(Boolean).join('\n');
       whatsappVerifyBtn.href = `https://wa.me/923322766209?text=${encodeURIComponent(waText)}`;
@@ -1186,11 +1416,16 @@
     modal.addEventListener('click', (e) => {
       if (e.target === modal) closeModal();
     });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
 
     // Initial render
     setAmount(5);
+    selectPaymentMethod('EasyPaisa');
     updateStatsUI();
     renderFeed();
+    loadVerifiedDonations();
   </script>
 </body>
 </html>
